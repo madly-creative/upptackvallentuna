@@ -913,8 +913,8 @@ export const events = [
     title: "Julmarknad på fritidsgården Mega",
     date: "2026-12-04",
     addedDate: "2026-11-29",
-    when: "Fre 4 dec · 15–18",
-    time: "15:00 – 18:00",
+    when: "Fre 4 dec · 16–20",
+    time: "16:00 – 20:00",
     cat: "MARKNAD",
     kids: true,
     note: "Julmarknad för barn, ungdomar och familjer på fritidsgården Mega: musik, julaktiviteter, loppis, försäljning till klasskassor, varm choklad, glögg, lussebullar och brända mandlar. Därefter julmys för ungdomar med Open Mic.",
@@ -1278,7 +1278,7 @@ export const EVENT_CONTENT = {
       <p>Från 495 kr per person, sällskap upp till 30 personer. Lediga datum och bokning: <a href="https://hokeriet.understory.io/sv" target="_blank" rel="noopener">Hökeriets bokning</a>.</p>`,
   },
   "Julmarknad på fritidsgården Mega": {
-    body: `<p>Fredag 4 december på <strong>fritidsgården Mega</strong>, Gymnasievägen 5. Kl. 15–18 julmarknad för barn, ungdomar och familjer med musik, julaktiviteter, loppis, försäljning till klasskassor, varm choklad, glögg, lussebullar och brända mandlar. Kl. 18–22.45 julmys för ungdomar med fika, julmusik, spel, pyssel och Open Mic.</p>
+    body: `<p>Fredag 4 december kl. 16–20 på <strong>fritidsgården Mega</strong>, Gymnasievägen 5. Julmarknad för barn, ungdomar och familjer med musik, julaktiviteter, loppis, försäljning till klasskassor, varm choklad, glögg, lussebullar och brända mandlar. Under kvällen blir det också julmys för ungdomar med fika, julmusik, spel, pyssel och Open Mic.</p>
       <p>Arrangör: Ung Fritid, Vallentuna kommun. Källa: <a href="https://www.vallentuna.se/uppleva-och-gora/evenemang-och-motesplatser/evenemang/evenemang/2026-11-27-julmarknad-fritidsgarden-mega" target="_blank" rel="noopener">Vallentuna kommuns evenemangskalender</a>. Bild: Pixabay, via kommunen.</p>`,
   },
   "Julpyssel i Orkesta bygdegård": {
