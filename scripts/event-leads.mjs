@@ -100,6 +100,7 @@ export function pageText(html, baseUrl) {
     .replace(/&nbsp;/g, " ")
     .replace(/&amp;/g, "&")
     .replace(/&#(\d+);/g, (_, n) => String.fromCharCode(Number(n)))
+    .replace(/&#x([0-9a-f]+);/gi, (_, n) => String.fromCharCode(parseInt(n, 16)))
     .replace(/[ \t]+/g, " ")
     .replace(/\n\s*/g, "\n")
     .replace(/\n{2,}/g, "\n")
