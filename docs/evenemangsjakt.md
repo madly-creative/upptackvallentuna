@@ -43,6 +43,7 @@ node scripts/event-check.mjs --known    # allt som redan finns (för dubblettkol
 | Hökeriet (hokeriet.understory.io) | `--page` | Mat- och musikkvällar. |
 | Jano (jano.nu), VaDoM, Bluesföreningen | `--page` | |
 | vallentuna.info | `--page` | Turistsidan, ofta samma som kommunen. |
+| Inskickade via `/lagg-till-evenemang.html` | mejl till info@ med ämnet "Evenemang att granska" | Arrangören har intygat öppet för alla och lov att visa. Mejlet har ett färdigt JSON-utkast för `event-add.mjs`. `venue: "NY: …"` betyder att platsen saknas i `eventVenues.js`. Kontrollera ändå mot länken eller en annan källa. |
 | Facebook-evenemang | bara i inbyggda webbläsaren på Juhas Mac om den är nåbar | Endast tips; bekräfta mot en öppen sida. |
 
 Nätverket i molnmiljön släpper igenom värdarna ovan. Blockeras en ny källa: skriv det i PR:en i stället för att gå runt det.

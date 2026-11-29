@@ -3640,6 +3640,9 @@ import {
       if(tabs[k]){ tabs[k].classList.toggle("on",on); tabs[k].setAttribute("aria-selected",on?"true":"false"); }
       if(panels[k]) panels[k].hidden=!on;
     });
+    // Evenemang skickas via /lagg-till-evenemang.html; fliken visar bara en länk dit.
+    const submit=document.getElementById("tipSubmit");
+    if(submit) submit.hidden=tipKind==="event";
     const msg=document.getElementById("evFormMsg");
     if(msg) msg.textContent="";
   }
@@ -3702,43 +3705,7 @@ import {
       }
       return;
     }
-    const title=document.getElementById("evTitle")?.value.trim();
-    const host=document.getElementById("evHost")?.value.trim();
-    const date=document.getElementById("evDate")?.value;
-    const time=document.getElementById("evTime")?.value.trim();
-    const note=document.getElementById("evNote")?.value.trim();
-    const email=document.getElementById("evEmail")?.value.trim();
-    if(!title||!host||!date){if(msg) msg.textContent="Fyll i titel, plats och datum.";return;}
-    const payload={id:"pe_"+Date.now(),title,host,date,time,note,email,status:"pending",at:new Date().toISOString()};
-    const fields={tipType:"evenemang",title,host,date,time,note,email,source:location.href};
-    const subject=`Evenemangstips: ${title}`;
-    if(msg) msg.textContent="Skickar…";
-    try{
-      const result=await deliverForm({
-        kind:"event",
-        subject,
-        fields,
-        persistLocal:()=>{
-          const pending=loadJSON(LS_PENDING,[]);
-          pending.push(payload);
-          saveJSON(LS_PENDING,pending);
-        }
-      });
-      const activate=/activat|confirm|check your email|bekräft/i.test(result.message||"");
-      if(msg) msg.textContent=activate
-        ? "Nästan klart — kolla info@upptackvallentuna.se (även skräppost) och bekräfta aktiveringsmejlet. Sedan fungerar tipsen."
-        : "Tack! Tipset är skickat till info@upptackvallentuna.se — syns inte publikt förrän det godkänts.";
-      ["evTitle","evHost","evDate","evTime","evNote","evEmail"].forEach(id=>{const el=document.getElementById(id);if(el) el.value="";});
-      renderPendingAdmin();
-      trackAction('submit_event',title);
-    }catch(err){
-      const mailto=buildMailtoUrl(subject,fields);
-      if(msg){
-        msg.innerHTML=err.code==="NOT_DEPLOYED"
-          ? `Lokalt läge — <a href="${mailto}">skicka tipset via e-post till info@</a> i stället.`
-          : `Kunde inte skicka automatiskt. <a href="${mailto}">Öppna e-post till info@upptackvallentuna.se</a> och skicka manuellt.`;
-      }
-    }
+    if(tipKind==="event") location.href="/lagg-till-evenemang.html";
   }
   /** @deprecated alias — older onclick bindings */
   async function submitEventForm(){ return submitTipForm(); }
@@ -4130,12 +4097,11 @@ import {
   function renderEventsFull(){
     const root=document.getElementById('handerEvx');
     if(!root) return;
-    root.innerHTML=evxPageHTML(events,{todayISO,title:`Händer i <em id="handerKommun">${escHtml(K)}</em>`,tipHref:"#skicka"});
+    root.innerHTML=evxPageHTML(events,{todayISO,title:`Händer i <em id="handerKommun">${escHtml(K)}</em>`,tipHref:"/lagg-till-evenemang.html"});
     const rec=document.getElementById('recurringSection');
     if(rec) root.querySelector('.evx-extra')?.append(rec);
     renderRecurringSection();
     evxApi=mountEventsPage(root,{header:'.topbar',onOpen:(key)=>{openEvent(key);return true;}});
-    root.querySelector('.evx-tip')?.addEventListener('click',ev=>{ev.preventDefault();setTipKind('event');showView('skicka');});
   }
   renderEventsFull();
 

@@ -665,3 +665,7 @@ h1,h2,h3,h4,.em-title,.ev-seo-month-h{letter-spacing:var(--display-track)!import
 @media (max-width:720px){
   .band--guides .journey,.band--picks .picks-grid,.band--guides .guides-home-row{scroll-padding-inline:18px}
 }
+
+/* Tipsa oss → Evenemang: pekar vidare till /lagg-till-evenemang.html */
+.tip-event-moved{font-size:16px;line-height:1.5;color:var(--ink-soft);margin:4px 0 0;max-width:52ch}
+#tipPanelEvent a.submit{display:inline-block;text-decoration:none}

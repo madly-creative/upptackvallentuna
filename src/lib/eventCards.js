@@ -67,7 +67,7 @@ export function evxGroups(list, todayISO) {
  * @param {object[]} allEvents alla evenemang (passerade hamnar i arkivet)
  * @param {{ todayISO: string, title: string, tipHref?: string }} opts
  */
-export function evxPageHTML(allEvents, { todayISO, title, tipHref = "/#skicka" }) {
+export function evxPageHTML(allEvents, { todayISO, title, tipHref = "/lagg-till-evenemang.html" }) {
   const sorted = allEvents
     .slice()
     .sort((a, b) => a.date.localeCompare(b.date) || String(a.time || "").localeCompare(String(b.time || "")));
@@ -92,7 +92,7 @@ export function evxPageHTML(allEvents, { todayISO, title, tipHref = "/#skicka" }
     .join("\n");
   return `    <div class="evx-head">
       <h1>${title}</h1>
-      <p class="evx-next">${upcoming.length} evenemang på gång i bygden, handplockade från arrangörerna.</p>
+      <p class="evx-next">${upcoming.length} evenemang på gång i bygden, handplockade från arrangörerna. <a class="evx-add" href="${esc(tipHref)}">Arrangerar du något? Lägg till det gratis</a></p>
     </div>
     <div class="evx-bar">
       <div class="evx-strip" aria-label="Datum de kommande sex veckorna"></div>
@@ -116,7 +116,7 @@ ${rails}
 ${archive}
         </ul>
       </details>
-      <a class="evx-tip" href="${esc(tipHref)}"><b>Saknas något?</b><span>Tipsa om ett evenemang så lägger vi in det. Uppgifterna kommer från arrangörerna, så kolla alltid källan närmare datum.</span></a>
+      <a class="evx-tip" href="${esc(tipHref)}"><b>Saknas något? Lägg till ett evenemang</b><span>Gratis för arrangörer. Jag granskar allt innan det kommer upp. Uppgifterna kommer från arrangörerna, så kolla alltid källan närmare datum.</span></a>
     </div>
 `;
 }

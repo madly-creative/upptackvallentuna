@@ -16,6 +16,7 @@ Principer: få eventnamn, egenskaper i stället för nya namn, automatik före h
 | Används evenemangsfiltren? | `filter {kind: evenemang, value}` | Events → filter |
 | Sparar/planerar man? | `action {type, item}`: fav_add, list_add, reminder, event_open, submit_* … | Events → action |
 | Fungerar nyhetsbrevet? | `action` `submit_newsletter` (item = sektion: `nyhetsbrev`, `nyhetsbrev-om`, `nyhetsbrev-sida`) delat med `page_summary.seen` för sektionen; `newsletter_confirmed` = bekräftad länk; `newsletter_error` (item = felkod) | Events → action, veckorapport |
+| Skickar arrangörer in evenemang? | `action` `submit_event` (item = kategori, t.ex. `KULTUR`) från `/lagg-till-evenemang.html`; `event_submit_error` (item = `invalid`, `fail`, `network`) | Events → action |
 | Spelar herofilmen någon roll? | Herons `seen` vs. klick i `sec=hero` (sök, genvägar) jämfört med andra sektioner | Veckorapport |
 
 ## Eventkatalog (sex namn, inga fler utan att uppdatera denna fil)
@@ -40,6 +41,7 @@ Omärkta block får vyns id (`hander`, `plats` …) eller närmaste sektions-id.
 
 ## Implementation
 
+- `public/lagg-till.js` — formuläret på `/lagg-till-evenemang.html` (`data-sec="lagg-till"`). Skickar till `netlify/functions/event-submit.mjs`, som mejlar inlämningen till info@ för granskning.
 - `public/nyhetsbrev.js` — formulär med `data-nyhetsbrev` (startsidan, Om, `/nyhetsbrev.html`). Skickar till `netlify/functions/subscribe.mjs` (Brevo, double opt-in) och mäter enligt ovan.
 
 - `public/ut.js` — hela mätlagret (kö tills Umami laddat, klick/utgående, sammanfattning, `window.ut`-API).
