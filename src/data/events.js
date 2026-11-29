@@ -882,6 +882,47 @@ export const events = [
     source: "https://www.hembygd.se/vallentuna/activities/57331",
   },
   {
+    host: "Saga Bio / Kårsta-Ekskogens bygdegård",
+    venue: "ekskogens-bygdegard",
+    title: "Saga Bio: Arne goes to space",
+    date: "2026-12-03",
+    addedDate: "2026-11-29",
+    when: "Tor 3 dec · 18–20",
+    time: "18:00 – 20:00",
+    cat: "KULTUR",
+    note: "Bio i bygdegården i Ekskogen: bröderna Arne och Stefan i norrländska Brobyn får en utomjording som inneboende. 120 kr, boka plats och betala på plats med Swish eller kontant.",
+    img: "/assets/evenemang/saga-bio-arne-goes-to-space/cover.webp",
+    source: "https://bygdegarden.nu/evenemang/arne-goes-to-space-kopia",
+  },
+  {
+    host: "Hökeriet",
+    venue: "hokeriet",
+    title: "Jul på Granby gård – julbord på Hökeriet",
+    date: "2026-12-03",
+    endDate: "2026-12-18",
+    addedDate: "2026-11-29",
+    when: "Tor–lör 3–18 dec",
+    time: "Sittningar 13–15 och 17–19",
+    cat: "MAT",
+    note: "Julbord på Hökeriet, Orkesta Granby Gård, med välkomstglögg i växthuset. Bokningsbara sittningar torsdag till lördag 3–18 december, för sällskap upp till 30 personer. Från 495 kr/person.",
+    source: "https://hokeriet.understory.io/sv",
+  },
+  {
+    host: "Ung Fritid, Vallentuna kommun",
+    venue: "fritidsgarden-mega",
+    title: "Julmarknad på fritidsgården Mega",
+    date: "2026-12-04",
+    addedDate: "2026-11-29",
+    when: "Fre 4 dec · 15–18",
+    time: "15:00 – 18:00",
+    cat: "MARKNAD",
+    kids: true,
+    note: "Julmarknad för barn, ungdomar och familjer på fritidsgården Mega: musik, julaktiviteter, loppis, försäljning till klasskassor, varm choklad, glögg, lussebullar och brända mandlar. Därefter julmys för ungdomar med Open Mic.",
+    img: "/assets/evenemang/julmarknad-mega/cover.webp",
+    imgFit: "native",
+    source: "https://www.vallentuna.se/uppleva-och-gora/evenemang-och-motesplatser/evenemang/evenemang/2026-11-27-julmarknad-fritidsgarden-mega",
+  },
+  {
     host: "Össeby församling",
     venue: "karsta-kyrka",
     title: "Julkonsert med Össeby Gospel",
@@ -938,6 +979,19 @@ export const events = [
     source: "https://nortic.se/ticket/event/85592",
   },
   {
+    host: "Orkesta hembygdsförening",
+    venue: "orkesta-bygdegard",
+    title: "Julpyssel i Orkesta bygdegård",
+    date: "2026-12-05",
+    addedDate: "2026-11-29",
+    when: "Lör 5 dec · 10–14:30",
+    time: "10:00 – 14:30",
+    cat: "KULTUR",
+    kids: true,
+    note: "Julpyssel för barn i Orkesta bygdegård, Lindholmen: kl. 10–12 för 3–6 år och 12.30–14.30 från 7 år. Våfflor och dryck till försäljning. 50 kr för medlemmar, 100 kr för övriga.",
+    source: "https://www.orkestahembygd.se/event/julpyssel-1",
+  },
+  {
     host: "Orkesta Bygdegård Lindholmen",
     venue: "orkesta-bygdegard",
     title: "Julmarknad i Lindholmen",
@@ -963,6 +1017,19 @@ export const events = [
     source: "https://www.svenskakyrkan.se/kalender?eventId=71eb9730e0364652a2a6612832c547cf",
   },
   {
+    host: "Saga Bio / Kårsta-Ekskogens bygdegård",
+    venue: "ekskogens-bygdegard",
+    title: "Saga Bio: Jönssonligan och Wall Enberg",
+    date: "2026-12-06",
+    addedDate: "2026-11-29",
+    when: "Sön 6 dec · 18–20",
+    time: "18:00 – 20:00",
+    cat: "KULTUR",
+    note: "Bio i bygdegården i Ekskogen: Jönssonligan ska stjäla Wall Enbergs konstverk ur hans Franz Jäger-valv. 120 kr, boka plats och betala på plats med Swish eller kontant.",
+    img: "/assets/evenemang/saga-bio-jonssonligan/cover.webp",
+    source: "https://bygdegarden.nu/evenemang/jonssonligan-wall-enberg",
+  },
+  {
     host: "Tuna Bio / Kultur Vallentuna",
     venue: "vallentuna-teater",
     title: "Bio Halvåtta: Wild Horse Nine",
@@ -974,6 +1041,19 @@ export const events = [
     note: "Dramakomedi av Martin McDonagh på Vallentuna Teater, under militärkuppen i Chile 1973. Biljetter från 120 kr via Nortic.",
     img: "/assets/evenemang/bio-halvatta-wild-horse-nine/cover.webp",
     source: "https://nortic.se/ticket/event/85726",
+  },
+  {
+    host: "Saga Bio / Kårsta-Ekskogens bygdegård",
+    venue: "ekskogens-bygdegard",
+    title: "Cafébio: Jönssonligan och Wall Enberg",
+    date: "2026-12-10",
+    addedDate: "2026-11-29",
+    when: "Tor 10 dec · 13–15",
+    time: "13:00 – 15:00",
+    cat: "KULTUR",
+    note: "Eftermiddagsbio i bygdegården i Ekskogen med Jönssonligans nya kupp. 80 kr, boka plats och betala på plats med Swish eller kontant.",
+    img: "/assets/evenemang/saga-bio-jonssonligan/cover.webp",
+    source: "https://bygdegarden.nu/evenemang/jonssonligan-wall-enberg-kopia",
   },
   {
     host: "Vallentuna Kulturskola / Vallentuna församling",
@@ -1057,6 +1137,18 @@ export const events = [
     img: "/assets/evenemang/julkonsert-osseby/cover.webp",
     imgFit: "native",
     source: "https://www.vallentuna.info/event/julkonsert-med-osseby-kyrkokor-20261219",
+  },
+  {
+    host: "Orkesta hembygdsförening",
+    venue: "orkesta-bygdegard",
+    title: "Julklappsinslagning med julmys",
+    date: "2026-12-21",
+    addedDate: "2026-11-29",
+    when: "Mån 21 dec · 18–21",
+    time: "18:00 – 21:00",
+    cat: "KULTUR",
+    note: "Ta med julklapparna till Orkesta bygdegård och slå in dem med inspiration på plats. För vuxna; fika, inslagspapper och snören ingår. 80 kr.",
+    source: "https://www.orkestahembygd.se/event/paketinslagning",
   },
   {
     host: "Tuna Bio / Kultur Vallentuna",
@@ -1177,6 +1269,34 @@ export const events = [
 }));
 
 export const EVENT_CONTENT = {
+  "Saga Bio: Arne goes to space": {
+    body: `<p>Torsdag 3 december kl. 18–20 i <strong>Kårsta-Ekskogens bygdegård</strong>. Bröderna Arne och Stefan fyller dagarna i norrländska Brobyn med vedhuggning och jaktlagsgnabb, tills en utomjording kraschlandar bakom vedboden. Arne döper honom till Roland, Stefan vill inte ha någon snyltande rymdgubbe under sitt tak.</p>
+      <p>Biljett 120 kr. Boka plats via Saga Bio och betala på plats med Swish eller kontant; platsen hålls till 15 minuter före start. Källa och bild: <a href="https://bygdegarden.nu/evenemang/arne-goes-to-space-kopia" target="_blank" rel="noopener">bygdegarden.nu</a>.</p>`,
+  },
+  "Jul på Granby gård – julbord på Hökeriet": {
+    body: `<p>Torsdagar, fredagar och lördagar 3–18 december på <strong>Hökeriet, Orkesta Granby Gård</strong>. Traditionellt men personligt utformat julbord, med gott om gröna rätter för den som vill. Sällskapet samlas i det frostbitna, juldekorerade växthuset för varm glögg innan det är dags att gå till bords. Sittningarna är två timmar, kl. 13–15 eller 17–19 beroende på dag.</p>
+      <p>Från 495 kr per person, sällskap upp till 30 personer. Lediga datum och bokning: <a href="https://hokeriet.understory.io/sv" target="_blank" rel="noopener">Hökeriets bokning</a>.</p>`,
+  },
+  "Julmarknad på fritidsgården Mega": {
+    body: `<p>Fredag 4 december på <strong>fritidsgården Mega</strong>, Gymnasievägen 5. Kl. 15–18 julmarknad för barn, ungdomar och familjer med musik, julaktiviteter, loppis, försäljning till klasskassor, varm choklad, glögg, lussebullar och brända mandlar. Kl. 18–22.45 julmys för ungdomar med fika, julmusik, spel, pyssel och Open Mic.</p>
+      <p>Arrangör: Ung Fritid, Vallentuna kommun. Källa: <a href="https://www.vallentuna.se/uppleva-och-gora/evenemang-och-motesplatser/evenemang/evenemang/2026-11-27-julmarknad-fritidsgarden-mega" target="_blank" rel="noopener">Vallentuna kommuns evenemangskalender</a>. Bild: Pixabay, via kommunen.</p>`,
+  },
+  "Julpyssel i Orkesta bygdegård": {
+    body: `<p>Lördag 5 december i <strong>Orkesta bygdegård, Lindholmen</strong>. Två pysselpass: kl. 10–12 (rekommenderat 3–6 år) och kl. 12.30–14.30 (från 7 år). Åldrarna är bara en rekommendation, barn är välkomna i båda grupperna. Våfflor och dryck till försäljning.</p>
+      <p>Entré för pysslande barn 50 kr (medlem) eller 100 kr. Källa: <a href="https://www.orkestahembygd.se/event/julpyssel-1" target="_blank" rel="noopener">Orkesta hembygdsförening</a>.</p>`,
+  },
+  "Saga Bio: Jönssonligan och Wall Enberg": {
+    body: `<p>Söndag 6 december kl. 18–20 i <strong>Kårsta-Ekskogens bygdegård</strong>. Efter att ha blivit lurade av Wall Enberg bestämmer sig Jönssonligan för att stjäla hans mest kära ägodel: ett konstverk värt 400 miljoner kronor i hans privata Franz Jäger-valv.</p>
+      <p>Biljett 120 kr. Boka plats via Saga Bio och betala på plats med Swish eller kontant. Källa och bild: <a href="https://bygdegarden.nu/evenemang/jonssonligan-wall-enberg" target="_blank" rel="noopener">bygdegarden.nu</a>.</p>`,
+  },
+  "Cafébio: Jönssonligan och Wall Enberg": {
+    body: `<p>Torsdag 10 december kl. 13–15 i <strong>Kårsta-Ekskogens bygdegård</strong>. Saga Bios cafébio visar <em>Jönssonligan &amp; Wall Enberg</em>, där ligan ska stjäla Wall Enbergs konstverk ur Franz Jäger-valvet.</p>
+      <p>Biljett 80 kr. Boka plats via Saga Bio och betala på plats med Swish eller kontant. Källa och bild: <a href="https://bygdegarden.nu/evenemang/jonssonligan-wall-enberg-kopia" target="_blank" rel="noopener">bygdegarden.nu</a>.</p>`,
+  },
+  "Julklappsinslagning med julmys": {
+    body: `<p>Måndag 21 december kl. 18–21 i <strong>Orkesta bygdegård, Lindholmen</strong>. Ta med dina julklappar och få dem inslagna, eller skapa egna paket med inspiration på plats. Ett kreativt och avkopplande kvällsevenemang för vuxna där fika, inslagspapper, snören och julstämning ingår.</p>
+      <p>Avgift 80 kr. Källa: <a href="https://www.orkestahembygd.se/event/paketinslagning" target="_blank" rel="noopener">Orkesta hembygdsförening</a>.</p>`,
+  },
   "barnKUL Sagoyoga": {
     body: `<p>Lördag 28 november kl. 11–11.45 i <strong>Kulturrummet, Vallentuna Kulturhus</strong>. Lekfull familje- och barnyoga för barn 3–7 år med en medföljande vuxen. Julia Fredäng leder rörelser, andningsövningar och avslappning, vävda samman med högläsning och sagoberättande.</p>
       <p>Gratis, ingen förbokning. Arrangör: Kultur Vallentuna. Källa och bild: <a href="https://www.vallentuna.se/uppleva-och-gora/evenemang-och-motesplatser/evenemang/evenemang/2026-11-18-barnkul-sagoyoga" target="_blank" rel="noopener">Vallentuna kommuns evenemangskalender</a>.</p>`,

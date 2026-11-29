@@ -29,5 +29,6 @@ export const EVENT_VENUES = {
   svista: { name: "Svista", addressLocality: "Brottby" },
   angarn: { name: "Angarns Bio", addressLocality: "Angarn" },
   konstrundan: { name: "Öppna ateljéer i Täby och Vallentuna", addressLocality: "Vallentuna" },
+  "fritidsgarden-mega": { name: "Fritidsgården Mega", streetAddress: "Gymnasievägen 5", addressLocality: "Vallentuna" },
   "vallentuna-kommun": { name: "Flera platser i Vallentuna", addressLocality: "Vallentuna" },
 };
