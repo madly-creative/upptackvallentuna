@@ -2103,7 +2103,9 @@ import {
     const v=document.getElementById('heroVideo');
     if(!v || !heroFilmAllowed()) return false;
     const small=window.matchMedia("(max-width: 760px)").matches;
-    const base=small?"/assets/hero/film-540":"/assets/hero/film-720";
+    // Säsongsfilm (t.ex. film-jul) väljs av det inbäddade skriptet i index.html
+    const name=(v.dataset.film&&/^[a-z-]+$/.test(v.dataset.film))?v.dataset.film:"film";
+    const base=`/assets/hero/${name}-${small?540:720}`;
     // Safari/iOS: H.264 först (VP9-WebM avkodas i mjukvara eller inte alls). Övriga: WebM först.
     const apple=/iP(hone|ad|od)|Macintosh/.test(navigator.userAgent) && !/Chrome|CriOS|Android/.test(navigator.userAgent);
     const webm=`<source src="${base}.webm" type="video/webm">`, mp4=`<source src="${base}.mp4" type="video/mp4">`;

@@ -217,6 +217,15 @@
       <!-- Herofilm: källor sätts av JS (bootHeroFilm) så att den aldrig laddas vid datasparläge/reducerad rörelse -->
       <video class="hero-video" id="heroVideo" muted playsinline webkit-playsinline disablepictureinpicture loop preload="none"
              poster="/assets/hero/film-poster.webp" aria-hidden="true" tabindex="-1"></video>
+      <script>
+        // Julfilm 25 nov–6 jan: byt stillbild och film innan första målningen. Resten av året gäller ordinarie film.
+        (function(){var d=new Date(),m=d.getMonth()+1,t=d.getDate();
+          if(!((m===11&&t>=25)||m===12||(m===1&&t<=6))) return;
+          var v=document.getElementById('heroVideo'),s=v&&v.previousElementSibling,p='/assets/hero/film-jul-poster.webp';
+          if(!v) return; v.dataset.film='film-jul'; v.setAttribute('poster',p);
+          if(s&&s.classList.contains('hero-slide')) s.style.backgroundImage="url('"+p+"')";
+        })();
+      </script>
     </div>
     <div class="hero-overlay" aria-hidden="true"></div>
     <div class="hero-inner">
