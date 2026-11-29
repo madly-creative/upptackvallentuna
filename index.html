@@ -637,18 +637,8 @@
         <input id="plEmail" type="email" placeholder="du@exempel.se" autocomplete="email" />
       </div>
       <div id="tipPanelEvent" role="tabpanel" aria-labelledby="tipTabEvent" hidden>
-        <label for="evTitle">Titel</label>
-        <input id="evTitle" placeholder="Vad heter evenemanget?" autocomplete="off" />
-        <label for="evHost">Plats / adress</label>
-        <input id="evHost" placeholder="T.ex. Orkesta Bygdegård eller gatuadress" autocomplete="off" />
-        <label for="evDate">Datum</label>
-        <input id="evDate" type="date" />
-        <label for="evTime">Tid</label>
-        <input id="evTime" placeholder="10:00 – 15:00" />
-        <label for="evNote">Kort beskrivning</label>
-        <textarea id="evNote" placeholder="Vad händer, för vem, entré?"></textarea>
-        <label for="evEmail">Din e-post (för uppföljning)</label>
-        <input id="evEmail" type="email" placeholder="du@exempel.se" autocomplete="email" />
+        <p class="tip-event-moved">Evenemang har ett eget formulär med datum, tider och plats, så att det blir rätt i kalendern från början. Gratis för arrangörer.</p>
+        <a class="submit" href="/lagg-till-evenemang.html">Lägg till evenemang →</a>
       </div>
       <div id="tipPanelSmultron" role="tabpanel" aria-labelledby="tipTabSmultron" hidden>
         <label for="smName">Vad kallas platsen?</label>
@@ -662,7 +652,7 @@
         <label for="smEmail">Din e-post (för uppföljning)</label>
         <input id="smEmail" type="email" placeholder="du@exempel.se" autocomplete="email" />
       </div>
-      <button type="button" class="submit" onclick="submitTipForm()">Skicka tips</button>
+      <button type="button" class="submit" id="tipSubmit" onclick="submitTipForm()">Skicka tips</button>
       <p id="evFormMsg" style="margin-top:12px;font-size:13px;color:var(--ink-soft)"></p>
     </div>
     <div id="pendingAdmin" style="margin-top:28px"></div>
@@ -775,6 +765,7 @@
       <ul class="foot-list">
         <li><button type="button" onclick="setTipKind('place');showView('skicka')">Tipsa oss</button></li>
         <li><a href="mailto:info@upptackvallentuna.se">info@upptackvallentuna.se</a></li>
+        <li><a href="/lagg-till-evenemang.html">Lägg till evenemang</a></li>
         <li><a href="/evenemang.html">Evenemangskalender</a></li>
         <li><button type="button" onclick="showView('om')">Om Upptäck Vallentuna</button></li>
         <li><button type="button" onclick="showView('listor')">Dina listor</button></li>

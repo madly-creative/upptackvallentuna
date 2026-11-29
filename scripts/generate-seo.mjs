@@ -200,6 +200,8 @@ ${body}
     <span>·</span>
     <a href="/integritet.html">Integritet</a>
     <span>·</span>
+    <a href="/lagg-till-evenemang.html">Lägg till evenemang</a>
+    <span>·</span>
     <a href="mailto:${esc(SITE.contactEmail)}">Tips</a>
   </footer>
   <p class="built-by"><a href="https://www.fvno.se/" target="_blank" rel="noopener">Byggd av Formverket Norrort</a></p>
@@ -668,6 +670,7 @@ const urls = [
   { loc: `${base}/evenemang.html`, priority: "0.9", changefreq: "weekly" },
   { loc: `${base}/om.html`, priority: "0.6", changefreq: "monthly" },
   { loc: `${base}/nyhetsbrev.html`, priority: "0.4", changefreq: "monthly" },
+  { loc: `${base}/lagg-till-evenemang.html`, priority: "0.5", changefreq: "monthly" },
   { loc: `${base}/integritet.html`, priority: "0.3", changefreq: "yearly" },
   ...placeUrls.map((u) => ({ ...u, changefreq: "weekly" })),
   ...eventUrls.map((u) => ({ ...u, changefreq: "weekly" })),
@@ -761,6 +764,8 @@ ${evPageHTML}  </main>
     <a href="/om.html">Om Upptäck Vallentuna</a>
     <span>·</span>
     <a href="/integritet.html">Integritet</a>
+    <span>·</span>
+    <a href="/lagg-till-evenemang.html">Lägg till evenemang</a>
     <span>·</span>
     <a href="mailto:${esc(SITE.contactEmail)}">Tips</a>
   </footer>

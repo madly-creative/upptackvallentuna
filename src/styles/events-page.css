@@ -7,6 +7,8 @@
 
 .evx-head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:12px 40px;margin-bottom:18px}
 .evx-head h1{margin:0}
+.evx-add{display:inline-block;font-weight:600;color:var(--c-meadow);text-decoration:underline;text-underline-offset:3px;white-space:nowrap}
+.evx-add::after{content:" →"}
 .evx .evx-next{margin:0;max-width:44ch;font-size:16px;color:var(--ink-soft)}
 .evx .evx-next a{color:var(--c-ink);font-weight:600}
 

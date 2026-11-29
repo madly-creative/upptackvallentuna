@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lägg till evenemang — Upptäck Vallentuna</title>
+  <meta name="description" content="Arrangerar du något i Vallentuna som är öppet för alla? Skicka in det här så kommer det med i evenemangskalendern. Gratis för arrangörer.">
+  <link rel="canonical" href="https://upptackvallentuna.se/lagg-till-evenemang.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Lägg till evenemang — Upptäck Vallentuna">
+  <meta property="og:description" content="Konsert, loppis, föreningskväll eller marknad i Vallentuna? Skicka in det gratis till evenemangskalendern.">
+  <meta property="og:url" content="https://upptackvallentuna.se/lagg-till-evenemang.html">
+  <meta property="og:image" content="https://upptackvallentuna.se/assets/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Vallentuna kvarn i kvällsljus vid Vallentunasjön">
+  <meta property="og:locale" content="sv_SE">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://upptackvallentuna.se/assets/og.jpg">
+  <meta name="theme-color" content="#37472f">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Vallentuna">
+  <link rel="icon" href="/icons/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/icons/favicon.png" type="image/png" sizes="128x128">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@400..700&family=Figtree:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/src/styles/seo-site.css">
+  <script src="/pwa-boot.js" defer></script>
+  <script defer src="https://cloud.umami.is/script.js" data-website-id="f52ab92f-5136-450c-b9b7-cef84fe73c02"></script>
+  <script defer src="/ut.js"></script>
+  <script defer src="/lagg-till.js"></script>
+</head>
+<body class="seo-page">
+  <header class="seo-top">
+    <a class="seo-brand" href="/" aria-label="Upptäck Vallentuna – startsida"><img src="/assets/shared/logo.svg" alt="" width="195" height="50"></a>
+    <nav aria-label="Sekundär">
+      <a href="/">Startsida</a>
+      <a href="/evenemang.html">Evenemang</a>
+      <a href="/om.html">Om</a>
+      <a href="/integritet.html">Integritet</a>
+    </nav>
+  </header>
+  <main class="seo-main add-ev" data-sec="lagg-till">
+    <p class="add-ev-eyebrow">För arrangörer · gratis</p>
+    <h1>Lägg till ett evenemang</h1>
+    <p class="lede">Konsert i kyrkan, loppis på gården, bygdegårdsfest eller föreningsmöte som alla får komma till? Berätta om det här så kommer det med i <a href="/evenemang.html">kalendern</a>.</p>
+    <ul class="add-ev-promises">
+      <li><b>Kostar ingenting.</b> Inte nu och inte sen. Inga betalda placeringar.</li>
+      <li><b>Jag läser allt själv.</b> Inget publiceras automatiskt. Oftast är det uppe inom ett par dagar.</li>
+      <li><b>Din e-post syns aldrig.</b> Den används bara om jag behöver fråga något.</li>
+    </ul>
+
+    <form class="add-ev-form" id="addEventForm" novalidate>
+      <fieldset>
+        <legend>Evenemanget</legend>
+        <div class="f">
+          <label for="ev-title">Vad heter evenemanget?</label>
+          <input id="ev-title" name="title" required minlength="3" maxlength="120" autocomplete="off">
+        </div>
+        <div class="f">
+          <label for="ev-host">Vem arrangerar?</label>
+          <span class="hint" id="ev-host-hint">Förening, församling, företag eller ditt eget namn.</span>
+          <input id="ev-host" name="host" required minlength="2" maxlength="120" aria-describedby="ev-host-hint" autocomplete="organization">
+        </div>
+        <div class="f">
+          <label for="ev-cat">Vad för slags evenemang?</label>
+          <select id="ev-cat" name="cat" required>
+            <option value="" selected disabled>Välj</option>
+            <option value="KULTUR">Kultur: musik, teater, film, föredrag</option>
+            <option value="MARKNAD">Marknad, loppis eller julmarknad</option>
+            <option value="MAT">Mat och dryck</option>
+            <option value="NATUR">Natur och friluftsliv</option>
+            <option value="SPORT">Sport och motion</option>
+            <option value="FESTIVAL">Festival</option>
+          </select>
+        </div>
+        <div class="f">
+          <label for="ev-description">Beskrivning</label>
+          <span class="hint" id="ev-description-hint">Vad händer, för vem och vad ska man ta med? Skriv som till en granne.</span>
+          <textarea id="ev-description" name="description" required minlength="20" maxlength="1500" rows="5" aria-describedby="ev-description-hint"></textarea>
+        </div>
+        <label class="check"><input type="checkbox" name="kids"> Passar barn och familjer</label>
+      </fieldset>
+
+      <fieldset>
+        <legend>När</legend>
+        <div class="row">
+          <div class="f">
+            <label for="ev-date">Datum</label>
+            <input id="ev-date" name="date" type="date" required>
+          </div>
+          <div class="f">
+            <label for="ev-start">Börjar</label>
+            <input id="ev-start" name="start" type="time" required>
+          </div>
+        </div>
+        <div class="row">
+          <div class="f">
+            <label for="ev-endDate">Sista dag <span class="opt">om det pågår flera dagar</span></label>
+            <input id="ev-endDate" name="endDate" type="date">
+          </div>
+          <div class="f">
+            <label for="ev-end">Slutar <span class="opt">frivilligt</span></label>
+            <input id="ev-end" name="end" type="time">
+          </div>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>Var</legend>
+        <div class="f">
+          <label for="ev-venue">Plats</label>
+          <span class="hint" id="ev-venue-hint">Lokalen eller stället, till exempel Orkesta bygdegård.</span>
+          <input id="ev-venue" name="venue" required minlength="2" maxlength="120" aria-describedby="ev-venue-hint" autocomplete="off">
+        </div>
+        <div class="f">
+          <label for="ev-address">Adress <span class="opt">om du har den</span></label>
+          <span class="hint" id="ev-address-hint">Gatuadress och ort, så att besökarna hittar rätt.</span>
+          <input id="ev-address" name="address" maxlength="160" aria-describedby="ev-address-hint" autocomplete="off">
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>Mer information</legend>
+        <div class="f">
+          <label for="ev-price">Entré <span class="opt">frivilligt</span></label>
+          <input id="ev-price" name="price" maxlength="80" placeholder="Fri entré, 100 kr, biljett via …" autocomplete="off">
+        </div>
+        <div class="f">
+          <label for="ev-url">Länk till evenemanget</label>
+          <span class="hint" id="ev-url-hint">Er egen sida, ett Facebook-evenemang eller biljettsidan. Med en länk går det fortare för mig att kontrollera.</span>
+          <input id="ev-url" name="url" type="url" inputmode="url" maxlength="500" placeholder="https://" aria-describedby="ev-url-hint" autocomplete="url">
+        </div>
+        <div class="f">
+          <label for="ev-email">Din e-post</label>
+          <span class="hint" id="ev-email-hint">Syns aldrig på sajten.</span>
+          <input id="ev-email" name="email" type="email" required inputmode="email" maxlength="200" aria-describedby="ev-email-hint" autocomplete="email">
+        </div>
+      </fieldset>
+
+      <div class="confirm">
+        <label class="check"><input type="checkbox" name="open" required> Evenemanget är öppet för alla, inte bara för medlemmar eller inbjudna.</label>
+        <label class="check"><input type="checkbox" name="permission" required> Jag arrangerar det själv, eller vet att arrangören vill att det syns här.</label>
+      </div>
+
+      <input class="letter-hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+      <button type="submit" class="add-ev-submit">Skicka in evenemanget</button>
+      <p class="add-ev-status" role="status" aria-live="polite"></p>
+      <p class="add-ev-fine">Uppgifterna om evenemanget kan publiceras när jag har granskat dem. Din e-post sparas bara i min inkorg. <a href="/integritet.html#evenemang">Så hanterar jag uppgifterna</a>.</p>
+    </form>
+
+    <div class="add-ev-done" id="addEventDone" hidden tabindex="-1">
+      <h2>Tack, nu har jag fått det!</h2>
+      <p>Jag tittar på evenemanget och lägger in det i kalendern, oftast inom ett par dagar. Behöver jag fråga något hör jag av mig på mejlen.</p>
+      <p class="add-ev-again"><button type="button" id="addEventAgain">Lägg till ett evenemang till</button> <a href="/evenemang.html">Se vad som händer →</a></p>
+      <p class="om-sign">— Juha</p>
+    </div>
+  </main>
+  <footer class="seo-foot">
+    <a href="/">Startsida</a>
+    <span>·</span>
+    <a href="/evenemang.html">Evenemang</a>
+    <span>·</span>
+    <a href="/om.html">Om Upptäck Vallentuna</a>
+    <span>·</span>
+    <a href="/integritet.html">Integritet</a>
+  </footer>
+  <p class="built-by"><a href="https://www.fvno.se/" target="_blank" rel="noopener">Byggd av Formverket Norrort</a></p>
+</body>
+</html>
