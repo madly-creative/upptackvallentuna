@@ -260,6 +260,23 @@
     </div>
   </div>
 
+  <!-- Jul i Vallentuna: säsongssektion 25 nov–6 jan (samma fönster som julfilmen), fylls av renderJul() -->
+  <div class="band band--jul" id="julBand" data-sec="jul" hidden>
+  <section class="jul-sec" aria-labelledby="julTitle">
+    <header class="jul-head">
+      <p class="jul-eyebrow"><span aria-hidden="true">✦</span> 25 november – 6 januari</p>
+      <h2 id="julTitle">Jul i Vallentuna</h2>
+      <p class="jul-lede">Julmarknader, konserter, lucia och julbord, samlat på ett ställe.</p>
+    </header>
+    <div class="jul-events" id="julEvents"></div>
+    <nav class="jul-tiles" aria-label="Mer jul i Vallentuna">
+      <button type="button" class="jul-tile" data-track="jul-julbord" onclick="heroGoSearch('julbord')"><b>Julbord</b><span>Boka bord i bygden</span></button>
+      <button type="button" class="jul-tile" data-track="jul-julklappar" onclick="openCategory('gard')"><b>Julklappar från gårdarna</b><span>Gårdsbutiker och hantverk</span></button>
+      <button type="button" class="jul-tile" data-track="jul-alla" onclick="showView('hander')"><b>Hela julkalendern</b><span>Alla evenemang till trettonhelgen</span></button>
+    </nav>
+  </section>
+  </div>
+
   <div class="band band--discover" data-sec="vart-vill-du">
   <!-- Discover — search-first place invite -->
   <section class="home-discover" id="homeDiscover" aria-labelledby="homeDiscoverTitle">

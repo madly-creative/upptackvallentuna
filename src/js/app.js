@@ -2556,6 +2556,23 @@ import {
     startHomeHeroCarousel();
   }
 
+  /* ---------- Jul i Vallentuna (säsong 25 nov–6 jan) ---------- */
+  const JUL_RE=/(^|[^a-zåäö])(jul|lucia|advent|glögg|tomte|pepparkak|trettond)/i;
+  function isJulSeason(d=new Date()){
+    const m=d.getMonth()+1, t=d.getDate();
+    return (m===11&&t>=25)||m===12||(m===1&&t<=6);
+  }
+  function renderJul(){
+    const band=document.getElementById('julBand');
+    const host=document.getElementById('julEvents');
+    if(!band||!host) return;
+    const list=isJulSeason()?liveEvents.filter(e=>JUL_RE.test(`${e.title} ${e.cat||""}`)).slice(0,12):[];
+    if(!list.length){ band.hidden=true; host.innerHTML=""; return; }
+    host.innerHTML=happenScrollHTML(list.map(e=>eventCard(e,true)).join(""),"Julevenemang");
+    band.hidden=false;
+    wireHappenScroll(host);
+    fitNativeImages(host);
+  }
   function renderTodayBrief(){
     const grid=document.getElementById('todayBriefGrid');
     const featureEl=document.getElementById('todayBriefFeature');
@@ -2724,6 +2741,7 @@ import {
       grid.innerHTML="";
       refreshPulse();
       try{ renderTodayBrief(); }catch(e){}
+  try{ renderJul(); }catch(e){}
       return;
     }
     homeShownNames=new Set(pool.map(x=>x.p.name));
@@ -3728,6 +3746,7 @@ import {
       renderVoicesHome();
       renderLevererarHome();
       renderHappenHome();
+      try{ renderJul(); }catch(e){}
       renderLists();
       renderFavorites();
       renderPendingAdmin();
@@ -4811,6 +4830,7 @@ import {
       try{ renderVoicesHome(); }catch(e){}
       try{ renderLevererarHome(); }catch(e){}
       try{ renderHappenHome(); }catch(e){}
+      try{ renderJul(); }catch(e){}
       try{ renderRoute(); }catch(e){}
     }
     // Keep scroll position when deep-linking into a moment; otherwise go to top
