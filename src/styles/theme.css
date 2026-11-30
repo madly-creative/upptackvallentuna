@@ -742,3 +742,15 @@ h1,h2,h3,h4,.em-title,.ev-seo-month-h{letter-spacing:var(--display-track)!import
   .jul-tiles{grid-template-columns:1fr;gap:8px}
   .jul-tile{padding:14px 16px;gap:2px}
 }
+
+/* ---------- Kortrader: ingen kantfade, pilarna samlade uppe till höger ovanför korten ---------- */
+.happen-scroll.is-overflow{padding-top:56px}
+.happen-scroll .happen-scroll-fade,
+.happen-scroll .happen-scroll-hint{display:none}
+.happen-scroll .happen-scroll-prev,
+.happen-scroll .happen-scroll-next{top:0;bottom:auto;left:auto;width:44px;height:44px}
+.happen-scroll .happen-scroll-next{right:0}
+.happen-scroll .happen-scroll-prev{right:54px}
+/* I början/slutet: pilen ligger kvar men tonas ned, så paret inte hoppar */
+.happen-scroll.is-overflow.is-start .happen-scroll-prev,
+.happen-scroll.is-overflow.is-end .happen-scroll-next{opacity:.35;pointer-events:none;box-shadow:none}
