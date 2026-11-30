@@ -2223,6 +2223,16 @@ import {
     if(elMsg) elMsg.textContent=openN?"med öppettider just nu":"kolla öppettider";
 
     const ev=eventsToday[0]||liveEvents[0]||null;
+    const nx=document.getElementById('heroNext');
+    if(nx){
+      if(ev){
+        const n=daysUntil(ev.date);
+        const when=ev.date===todayISO?"Idag":n===1?"Imorgon":String(ev.when||"").split("·")[0].trim();
+        document.getElementById('heroNextWhen').textContent=when;
+        document.getElementById('heroNextTitle').textContent=ev.title;
+        nx.hidden=false;
+      } else nx.hidden=true;
+    }
     const evTitle=document.getElementById('heroEventTitle');
     const evSub=document.getElementById('heroEventSub');
     const evRow=document.getElementById('heroEventRow');

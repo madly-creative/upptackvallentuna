@@ -669,3 +669,18 @@ h1,h2,h3,h4,.em-title,.ev-seo-month-h{letter-spacing:var(--display-track)!import
 /* Tipsa oss → Evenemang: pekar vidare till /lagg-till-evenemang.html */
 .tip-event-moved{font-size:16px;line-height:1.5;color:var(--ink-soft);margin:4px 0 0;max-width:52ch}
 #tipPanelEvent a.submit{display:inline-block;text-decoration:none}
+
+/* Nästa evenemang i heron — en rad, syns i första skärmen även på mobil */
+.hero-next{
+  display:inline-flex;align-items:center;gap:10px;max-width:100%;margin-top:14px;
+  padding:10px 16px 10px 12px;border-radius:999px;cursor:pointer;
+  background:rgba(22,36,27,.55);border:1px solid rgba(255,255,255,.28);color:#fff;
+  -webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);
+  font:500 15px/1.2 var(--font-body);text-align:left;
+}
+.hero-next[hidden]{display:none}
+.hero-next-when{flex:none;padding:4px 9px;border-radius:999px;background:var(--c-raps,#F3C63F);color:var(--c-ink,#16241B);font-weight:700;font-size:13px}
+.hero-next-title{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.hero-next-go{flex:none;opacity:.8}
+.hero-next:hover{background:rgba(22,36,27,.75)}
+.hero-next:focus-visible{outline:2px solid var(--c-raps,#F3C63F);outline-offset:2px}

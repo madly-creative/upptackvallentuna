@@ -250,6 +250,12 @@
           <button type="button" class="hero-chip" onclick="showView('hander')">Evenemang</button>
           <button type="button" class="hero-chip" onclick="showView('karta')">Karta</button>
         </nav>
+        <!-- Nästa evenemang syns redan i första skärmen (43 % scrollar inte förbi 25 %, v48) -->
+        <button type="button" class="hero-next" id="heroNext" data-track="hero-nasta-evenemang" onclick="heroTodayOpenEvent()" hidden>
+          <span class="hero-next-when" id="heroNextWhen"></span>
+          <span class="hero-next-title" id="heroNextTitle"></span>
+          <span class="hero-next-go" aria-hidden="true">→</span>
+        </button>
       </div>
     </div>
   </div>
@@ -308,6 +314,12 @@
 
   </div>
 
+  <div class="band band--map" data-sec="nara-dig">
+  <!-- 3. Upptäck runt hörnet — karta (flyttad före Handplockat: 40 % klick/visning, v48) -->
+  <div id="naraDigRoot"></div>
+
+  </div>
+
   <div class="band band--picks" data-sec="handplockat">
   <!-- 4. Handplockat just nu -->
   <div class="sec picks-sec">
@@ -320,12 +332,6 @@
     </div>
     <div class="picks-grid" id="picksGrid"></div>
   </div>
-
-  </div>
-
-  <div class="band band--map" data-sec="nara-dig">
-  <!-- 3. Upptäck runt hörnet — karta -->
-  <div id="naraDigRoot"></div>
 
   </div>
 
