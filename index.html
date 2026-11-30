@@ -250,8 +250,31 @@
           <button type="button" class="hero-chip" onclick="showView('hander')">Evenemang</button>
           <button type="button" class="hero-chip" onclick="showView('karta')">Karta</button>
         </nav>
+        <!-- Nästa evenemang syns redan i första skärmen (43 % scrollar inte förbi 25 %, v48) -->
+        <button type="button" class="hero-next" id="heroNext" data-track="hero-nasta-evenemang" onclick="heroTodayOpenEvent()" hidden>
+          <span class="hero-next-when" id="heroNextWhen"></span>
+          <span class="hero-next-title" id="heroNextTitle"></span>
+          <span class="hero-next-go" aria-hidden="true">→</span>
+        </button>
       </div>
     </div>
+  </div>
+
+  <!-- Jul i Vallentuna: säsongssektion 25 nov–6 jan (samma fönster som julfilmen), fylls av renderJul() -->
+  <div class="band band--jul" id="julBand" data-sec="jul" hidden>
+  <section class="jul-sec" aria-labelledby="julTitle">
+    <header class="jul-head">
+      <p class="jul-eyebrow"><span aria-hidden="true">✦</span> 25 november – 6 januari</p>
+      <h2 id="julTitle">Jul i Vallentuna</h2>
+      <p class="jul-lede">Julmarknader, konserter, lucia och julbord, samlat på ett ställe.</p>
+    </header>
+    <div class="jul-events" id="julEvents"></div>
+    <nav class="jul-tiles" aria-label="Mer jul i Vallentuna">
+      <button type="button" class="jul-tile" data-track="jul-julbord" onclick="heroGoSearch('julbord')"><b>Julbord</b><span>Boka bord i bygden</span></button>
+      <button type="button" class="jul-tile" data-track="jul-julklappar" onclick="openCategory('gard')"><b>Julklappar från gårdarna</b><span>Gårdsbutiker och hantverk</span></button>
+      <button type="button" class="jul-tile" data-track="jul-alla" onclick="showView('hander')"><b>Hela julkalendern</b><span>Alla evenemang till trettonhelgen</span></button>
+    </nav>
+  </section>
   </div>
 
   <div class="band band--discover" data-sec="vart-vill-du">
@@ -308,6 +331,12 @@
 
   </div>
 
+  <div class="band band--map" data-sec="nara-dig">
+  <!-- 3. Upptäck runt hörnet — karta (flyttad före Handplockat: 40 % klick/visning, v48) -->
+  <div id="naraDigRoot"></div>
+
+  </div>
+
   <div class="band band--picks" data-sec="handplockat">
   <!-- 4. Handplockat just nu -->
   <div class="sec picks-sec">
@@ -320,12 +349,6 @@
     </div>
     <div class="picks-grid" id="picksGrid"></div>
   </div>
-
-  </div>
-
-  <div class="band band--map" data-sec="nara-dig">
-  <!-- 3. Upptäck runt hörnet — karta -->
-  <div id="naraDigRoot"></div>
 
   </div>
 
