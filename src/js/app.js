@@ -2354,15 +2354,18 @@ import {
       <span class="happen-more-all-arrow" aria-hidden="true">→</span>
     </button>`;
     return `<div class="happen-scroll is-start">
+      <div class="happen-scroll-bar">
+        <span class="happen-scroll-label">Bläddra bland fler</span>
+        <button type="button" class="happen-scroll-prev" aria-label="Föregående evenemang">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M15 5l-7 7 7 7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <button type="button" class="happen-scroll-next" aria-label="Nästa evenemang">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M9 5l7 7-7 7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+      </div>
       <div class="happen-more" role="region" aria-label="${escHtml(ariaLabel||"Fler evenemang")}">${inner}${allTile}</div>
       <div class="happen-scroll-fade happen-scroll-fade-start" aria-hidden="true"></div>
       <div class="happen-scroll-fade happen-scroll-fade-end" aria-hidden="true"></div>
-      <button type="button" class="happen-scroll-prev" aria-label="Föregående evenemang">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M15 5l-7 7 7 7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-      </button>
-      <button type="button" class="happen-scroll-next" aria-label="Nästa evenemang">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M9 5l7 7-7 7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-      </button>
       <p class="happen-scroll-hint">Fler evenemang — scrolla eller använd pilarna</p>
     </div>`;
   }

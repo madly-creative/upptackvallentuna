@@ -743,14 +743,21 @@ h1,h2,h3,h4,.em-title,.ev-seo-month-h{letter-spacing:var(--display-track)!import
   .jul-tile{padding:14px 16px;gap:2px}
 }
 
-/* ---------- Kortrader: ingen kantfade, pilarna samlade uppe till höger ovanför korten ---------- */
-.happen-scroll.is-overflow{padding-top:56px}
+/* ---------- Kortrader: ingen kantfade; "Bläddra bland fler" + pilar i en rad ovanför korten ---------- */
 .happen-scroll .happen-scroll-fade,
 .happen-scroll .happen-scroll-hint{display:none}
+.happen-scroll-bar{display:flex;justify-content:flex-end;align-items:center;gap:10px;margin-bottom:16px}
+.happen-scroll:not(.is-overflow) .happen-scroll-bar{display:none}
+.happen-scroll-label{font:600 14px/1 var(--font-body);opacity:.8;margin-right:4px}
 .happen-scroll .happen-scroll-prev,
-.happen-scroll .happen-scroll-next{top:0;bottom:auto;left:auto;width:44px;height:44px}
-.happen-scroll .happen-scroll-next{right:0}
-.happen-scroll .happen-scroll-prev{right:54px}
+.happen-scroll .happen-scroll-next{position:static;width:44px;height:44px}
 /* I början/slutet: pilen ligger kvar men tonas ned, så paret inte hoppar */
 .happen-scroll.is-overflow.is-start .happen-scroll-prev,
 .happen-scroll.is-overflow.is-end .happen-scroll-next{opacity:.35;pointer-events:none;box-shadow:none}
+/* Jul: raden lyfts upp i höjd med ingressen så att korten kommer närmare rubriken */
+@media (min-width:761px){
+  .band--jul{--jul-gap:28px}
+  .band--jul .jul-head{margin-bottom:var(--jul-gap)}
+  .band--jul .jul-lede{max-width:min(60ch,calc(100% - 340px))}
+  .band--jul .happen-scroll-bar{position:absolute;right:0;bottom:calc(100% + var(--jul-gap));margin:0}
+}
