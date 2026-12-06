@@ -1030,6 +1030,20 @@ export const events = [
     source: "https://bygdegarden.nu/evenemang/jonssonligan-wall-enberg",
   },
   {
+    host: "Vallentuna kommun / Vallentuna Kulturskola",
+    venue: "karby-bibliotek",
+    title: "Julmingel på KUBen",
+    date: "2026-12-09",
+    addedDate: "2026-12-06",
+    when: "Ons 9 dec · 15:30–18:30",
+    time: "15:30 – 18:30",
+    cat: "KULTUR",
+    kids: true,
+    note: "Julmingel på KUBen i Karby: kulturskolan uppträder kl. 16 och 17, utställningen om Söderbergarna på Klockarborg, julkortspyssel och café. Gratis, ingen anmälan.",
+    img: "/assets/evenemang/julmingel-kuben/cover.webp",
+    source: "https://www.vallentuna.se/uppleva-och-gora/evenemang-och-motesplatser/evenemang/evenemang/2026-12-04-julmingel-pa-kuben",
+  },
+  {
     host: "Tuna Bio / Kultur Vallentuna",
     venue: "vallentuna-teater",
     title: "Bio Halvåtta: Wild Horse Nine",
@@ -1263,12 +1277,34 @@ export const events = [
     imgFit: "native",
     source: "https://www.vallentuna.se/uppleva-och-gora/evenemang-och-motesplatser/evenemang/evenemang/2026-10-21-varje-tugga-ar-en-maltid-med-richard-tellstrom",
   },
+  {
+    host: "Åbybergskyrkan / Kultur Vallentuna / Bilda / Bibliotek Vallentuna",
+    venue: "vallentuna-kulturhus",
+    title: "Fredens tid – samtal med Stig Fredrikson",
+    date: "2027-02-17",
+    addedDate: "2026-12-06",
+    when: "Ons 17 feb · 19–20",
+    time: "19:00 – 20:00",
+    cat: "KULTUR",
+    note: "Samtal i Samtiden i Kulturrummet, Vallentuna Kulturhus: utrikeskorrespondenten och Rysslandskännaren Stig Fredrikson om sin bok Fredens tid: det som formade mig.",
+    img: "/assets/evenemang/fredens-tid-stig-fredrikson/cover.webp",
+    imgFit: "native",
+    source: "https://www.vallentuna.se/uppleva-och-gora/evenemang-och-motesplatser/evenemang/evenemang/2026-12-03-fredens-tid",
+  },
 ].map((e) => ({
   img: FALLBACK_IMG,
   ...e,
 }));
 
 export const EVENT_CONTENT = {
+  "Julmingel på KUBen": {
+    body: `<p>Onsdag 9 december kl. 15.30–18.30 på <strong>KUBen i Karby</strong>, Vadavägen 1 C, Brottby. Kulturskolan uppträder kl. 16 och kl. 17. Utställningen om Söderbergarna på Klockarborg och föreningen Klockarborgs Vänner visas, i biblioteket kan barnen leta efter bilar som rymt från böckerna och i pysselhörnan gör man egna julkort.</p>
+      <p>Fritidsgården Karby Corner sköter caféet (kort eller Swish). Ingen anmälan och ingen kostnad. Arrangör: Vallentuna kommun. Källa och bild: <a href="https://www.vallentuna.se/uppleva-och-gora/evenemang-och-motesplatser/evenemang/evenemang/2026-12-04-julmingel-pa-kuben" target="_blank" rel="noopener">Vallentuna kommuns evenemangskalender</a>.</p>`,
+  },
+  "Fredens tid – samtal med Stig Fredrikson": {
+    body: `<p>Onsdag 17 februari kl. 19–20 i <strong>Kulturrummet, Vallentuna Kulturhus</strong>. Årets första Samtal i Samtiden med Stig Fredrikson, journalist, författare och tidigare redaktionschef för SVT:s Aktuellt, som under många år var korrespondent i USA och Sovjetunionen. Utgångspunkten är hans bok <em>Fredens tid: det som formade mig</em>, om ett liv i det fria ordets tjänst och om varför yttrandefriheten måste försvaras.</p>
+      <p>Arrangörer: Åbybergskyrkans församling, Kultur Vallentuna, Bilda och Bibliotek Vallentuna. Källa och bild: <a href="https://www.vallentuna.se/uppleva-och-gora/evenemang-och-motesplatser/evenemang/evenemang/2026-12-03-fredens-tid" target="_blank" rel="noopener">Vallentuna kommuns evenemangskalender</a>.</p>`,
+  },
   "Saga Bio: Arne goes to space": {
     body: `<p>Torsdag 3 december kl. 18–20 i <strong>Kårsta-Ekskogens bygdegård</strong>. Bröderna Arne och Stefan fyller dagarna i norrländska Brobyn med vedhuggning och jaktlagsgnabb, tills en utomjording kraschlandar bakom vedboden. Arne döper honom till Roland, Stefan vill inte ha någon snyltande rymdgubbe under sitt tak.</p>
       <p>Biljett 120 kr. Boka plats via Saga Bio och betala på plats med Swish eller kontant; platsen hålls till 15 minuter före start. Källa och bild: <a href="https://bygdegarden.nu/evenemang/arne-goes-to-space-kopia" target="_blank" rel="noopener">bygdegarden.nu</a>.</p>`,
