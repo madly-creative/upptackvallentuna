@@ -291,67 +291,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://upptackvallentuna.se/evenemang/jano-vivian-buczek-2026-11-29.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://upptackvallentuna.se/evenemang/saffransmysteriet-2026-11-29.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://upptackvallentuna.se/evenemang/vernissage-soderbergarna-pa-klockarborg-2026-11-29.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://upptackvallentuna.se/evenemang/jazzonsdag-med-basic-big-band-2026-12-02.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://upptackvallentuna.se/evenemang/hembygdstorsdag-vallentuna-pa-60-talet-2026-12-03.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://upptackvallentuna.se/evenemang/saga-bio-arne-goes-to-space-2026-12-03.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://upptackvallentuna.se/evenemang/jul-pa-granby-gard-julbord-pa-hokeriet-2026-12-03.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://upptackvallentuna.se/evenemang/julmarknad-pa-fritidsgarden-mega-2026-12-04.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://upptackvallentuna.se/evenemang/julkonsert-med-osseby-gospel-2026-12-05.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://upptackvallentuna.se/evenemang/barnkul-film-en-apkul-jul-2026-12-05.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://upptackvallentuna.se/evenemang/om-en-o-i-en-sjo-bokprat-med-gunilla-blome-2026-12-05.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://upptackvallentuna.se/evenemang/live-pa-bio-simson-och-delila-2026-12-05.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://upptackvallentuna.se/evenemang/julpyssel-i-orkesta-bygdegard-2026-12-05.html</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -367,6 +307,11 @@
   </url>
   <url>
     <loc>https://upptackvallentuna.se/evenemang/saga-bio-jonssonligan-och-wall-enberg-2026-12-06.html</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://upptackvallentuna.se/evenemang/julmingel-pa-kuben-2026-12-09.html</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -452,6 +397,11 @@
   </url>
   <url>
     <loc>https://upptackvallentuna.se/evenemang/varje-tugga-ar-en-maltid-richard-tellstrom-2027-01-24.html</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://upptackvallentuna.se/evenemang/fredens-tid-samtal-med-stig-fredrikson-2027-02-17.html</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
