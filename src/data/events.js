@@ -1139,6 +1139,20 @@ export const events = [
     source: "https://www.svenskakyrkan.se/kalender?eventId=3300e5894b0843af8dd73d9986c329cf",
   },
   {
+    host: "Allékören",
+    venue: "abybergskyrkan",
+    title: "Julkonsert med Allékören",
+    date: "2026-12-16",
+    addedDate: "2026-12-13",
+    when: "Ons 16 dec · 19–20:15",
+    time: "19:00 – 20:15",
+    cat: "KULTUR",
+    note: "Allékören sjunger traditionella och svängiga julsånger i Åbybergskyrkan, med luciatåg med barnkör och Johan Westre på piano. Entré 100 kr.",
+    img: "/assets/evenemang/julkonsert-allekoren/cover.webp",
+    imgFit: "native",
+    source: "https://www.vallentuna.se/uppleva-och-gora/evenemang-och-motesplatser/evenemang/evenemang/2026-12-08-julkonsert-med-allekoren",
+  },
+  {
     host: "Össeby församling",
     venue: "karsta-kyrka",
     title: "Julkonsert med Össeby kyrkokör",
@@ -1297,6 +1311,10 @@ export const events = [
 }));
 
 export const EVENT_CONTENT = {
+  "Julkonsert med Allékören": {
+    body: `<p>Onsdag 16 december kl. 19–20.15 i <strong>Åbybergskyrkan</strong>, Bergvägen 2. Allékören bjuder på traditionella och svängiga julsånger, med luciatåg med barnkör och Johan Westre på piano. Musikalisk ledare är Hélène Eidsheim Westlund.</p>
+      <p>Entré 100 kr. Förköp via mejl enligt arrangörens affisch, och anmälan finns på kommunens sida. Källor: <a href="https://www.vallentuna.se/uppleva-och-gora/evenemang-och-motesplatser/evenemang/evenemang/2026-12-08-julkonsert-med-allekoren" target="_blank" rel="noopener">Vallentuna kommuns evenemangskalender</a> och arrangörens affisch (även bild).</p>`,
+  },
   "Julmingel på KUBen": {
     body: `<p>Onsdag 9 december kl. 15.30–18.30 på <strong>KUBen i Karby</strong>, Vadavägen 1 C, Brottby. Kulturskolan uppträder kl. 16 och kl. 17. Utställningen om Söderbergarna på Klockarborg och föreningen Klockarborgs Vänner visas, i biblioteket kan barnen leta efter bilar som rymt från böckerna och i pysselhörnan gör man egna julkort.</p>
       <p>Fritidsgården Karby Corner sköter caféet (kort eller Swish). Ingen anmälan och ingen kostnad. Arrangör: Vallentuna kommun. Källa och bild: <a href="https://www.vallentuna.se/uppleva-och-gora/evenemang-och-motesplatser/evenemang/evenemang/2026-12-04-julmingel-pa-kuben" target="_blank" rel="noopener">Vallentuna kommuns evenemangskalender</a>.</p>`,
