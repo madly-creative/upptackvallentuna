@@ -291,26 +291,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://upptackvallentuna.se/evenemang/jul-pa-granby-gard-julbord-pa-hokeriet-2026-12-03.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://upptackvallentuna.se/evenemang/julkonsert-med-cantaton-och-fortissimo-2026-12-14.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://upptackvallentuna.se/evenemang/julkonsert-med-allekoren-2026-12-16.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://upptackvallentuna.se/evenemang/julkonsert-med-osseby-kyrkokor-2026-12-19.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://upptackvallentuna.se/evenemang/julklappsinslagning-med-julmys-2026-12-21.html</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
@@ -341,6 +321,16 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://upptackvallentuna.se/evenemang/barnkul-julgransplundring-2027-01-09.html</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://upptackvallentuna.se/evenemang/barnkul-knattebio-jumpers-operation-baver-2027-01-16.html</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://upptackvallentuna.se/evenemang/funkisfestivalen-2027-i-vallentuna-2027-01-22.html</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
@@ -356,7 +346,27 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://upptackvallentuna.se/evenemang/barnkul-sagoyoga-2027-01-30.html</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://upptackvallentuna.se/evenemang/hembygdstorsdag-hemberga-brunnen-som-forsvann-2027-02-04.html</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://upptackvallentuna.se/evenemang/jano-mats-och-morgan-feat-henrik-linder-2027-02-07.html</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://upptackvallentuna.se/evenemang/fredens-tid-samtal-med-stig-fredrikson-2027-02-17.html</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://upptackvallentuna.se/evenemang/jano-james-karin-experience-2027-02-21.html</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
