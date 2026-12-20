@@ -1223,6 +1223,36 @@ export const events = [
     source: "https://www.vallentuna.se/uppleva-och-gora/evenemang-och-motesplatser/evenemang/evenemang/2026-09-23-lovfilm-zootropolis-2",
   },
   {
+    host: "Vallentuna Folkdansförening / Kultur Vallentuna",
+    venue: "vallentuna-kulturhus",
+    title: "barnKUL Julgransplundring",
+    date: "2027-01-09",
+    addedDate: "2026-12-20",
+    when: "Lör 9 jan · 11–11:45",
+    time: "11:00 – 11:45",
+    cat: "KULTUR",
+    kids: true,
+    note: "Sjung och dansa ut julen med hela familjen i Vallentuna Kulturhus, tillsammans med Vallentuna Folkdansförening. Gratis, ingen föranmälan.",
+    img: "/assets/evenemang/barnkul-julgransplundring/cover.webp",
+    imgFit: "native",
+    source: "https://www.vallentuna.se/uppleva-och-gora/evenemang-och-motesplatser/evenemang/evenemang/2026-12-18-barnkul-julgransplundring",
+  },
+  {
+    host: "Kultur Vallentuna",
+    venue: "vallentuna-kulturhus",
+    title: "barnKUL Knattebio: Jumpers Operation Bäver",
+    date: "2027-01-16",
+    addedDate: "2026-12-20",
+    when: "Lör 16 jan · 11–12:45",
+    time: "11:00 – 12:45",
+    cat: "KULTUR",
+    kids: true,
+    note: "Knattebio i Vallentuna Kulturhus: den animerade sci-fi-komedin Jumpers Operation Bäver, där djurvännen Mabel för över sitt medvetande till en robotbäver. Gratis, ingen förbokning.",
+    img: "/assets/evenemang/barnkul-jumpers-operation-baver/cover.webp",
+    imgFit: "native",
+    source: "https://www.vallentuna.se/uppleva-och-gora/evenemang-och-motesplatser/evenemang/evenemang/2026-12-18-barnkul-jumpers-operation-baver",
+  },
+  {
     host: "Aktiv Fritid / Vallentuna Kulturskola",
     venue: "vallentuna-teater",
     title: "Funkisfestivalen 2027 i Vallentuna",
@@ -1263,12 +1293,108 @@ export const events = [
     imgFit: "native",
     source: "https://www.vallentuna.se/uppleva-och-gora/evenemang-och-motesplatser/evenemang/evenemang/2026-10-21-varje-tugga-ar-en-maltid-med-richard-tellstrom",
   },
+  {
+    host: "Kultur Vallentuna",
+    venue: "vallentuna-kulturhus",
+    title: "barnKUL Sagoyoga",
+    date: "2027-01-30",
+    addedDate: "2026-12-20",
+    when: "Lör 30 jan · 11–11:40",
+    time: "11:00 – 11:40",
+    cat: "KULTUR",
+    kids: true,
+    note: "Familjeyoga med sagan som utgångspunkt för barn 3–7 år och medföljande vuxen, med Julia Fredäng. Gratis, ingen föranmälan.",
+    img: "/assets/evenemang/barnkul-sagoyoga-jan/cover.webp",
+    imgFit: "native",
+    source: "https://www.vallentuna.se/uppleva-och-gora/evenemang-och-motesplatser/evenemang/evenemang/2026-12-15-barnkul-sagoyoga",
+  },
+  {
+    host: "Vallentuna Hembygdsförening / Kultur Vallentuna",
+    venue: "vallentuna-kulturhus",
+    title: "Hembygdstorsdag — Hemberga, brunnen som försvann",
+    date: "2027-02-04",
+    addedDate: "2026-12-20",
+    when: "Tor 4 feb · 19–20",
+    time: "19:00 – 20:00",
+    cat: "KULTUR",
+    note: "Kväll i Kulturrummet, Vallentuna Kulturhus, om brunnslivet i början av 1900-talet och om Hemberga brunn i Täby kyrkby, med musik av Jan Thor. Fri entré, ingen anmälan.",
+    img: "/assets/evenemang/hembygdstorsdag-hemberga/cover.webp",
+    imgFit: "native",
+    source: "https://www.vallentuna.se/uppleva-och-gora/evenemang-och-motesplatser/evenemang/evenemang/2026-12-16-hembygdstorsdag---hemberga---brunnen-som-forsvann",
+  },
+  {
+    host: "Jano / Vallentuna Teater",
+    venue: "vallentuna-teater",
+    title: "Jano — Mats och Morgan feat. Henrik Linder",
+    date: "2027-02-07",
+    addedDate: "2026-12-20",
+    when: "Sön 7 feb · 18:30",
+    time: "18:30",
+    cat: "KULTUR",
+    note: "Mats Öberg och Morgan Ågren, med basisten Henrik Linder från Dirty Loops, hos jazzklubben Jano på Vallentuna Teater. Jazz, fusion och progg. Biljetter via Nortic.",
+    source: "https://www.nortic.se/ticket/event/90085",
+  },
+  {
+    host: "Åbybergskyrkan / Kultur Vallentuna / Bilda / Bibliotek Vallentuna",
+    venue: "vallentuna-kulturhus",
+    title: "Fredens tid – samtal med Stig Fredrikson",
+    date: "2027-02-17",
+    addedDate: "2026-12-06",
+    when: "Ons 17 feb · 19–20",
+    time: "19:00 – 20:00",
+    cat: "KULTUR",
+    note: "Samtal i Samtiden i Kulturrummet, Vallentuna Kulturhus: utrikeskorrespondenten och Rysslandskännaren Stig Fredrikson om sin bok Fredens tid: det som formade mig.",
+    img: "/assets/evenemang/fredens-tid-stig-fredrikson/cover.webp",
+    imgFit: "native",
+    source: "https://www.vallentuna.se/uppleva-och-gora/evenemang-och-motesplatser/evenemang/evenemang/2026-12-03-fredens-tid",
+  },
+  {
+    host: "Jano / Vallentuna Teater",
+    venue: "vallentuna-teater",
+    title: "Jano — James & Karin Experience",
+    date: "2027-02-21",
+    addedDate: "2026-12-20",
+    when: "Sön 21 feb · 18:30",
+    time: "18:30",
+    cat: "KULTUR",
+    note: "Hyllning till Karin Ljungman och 70-talets barnsånger som Älgarna demonstrerar, med James Hollingworth och yngre musiker. Jano på Vallentuna Teater. Biljetter via Nortic.",
+    source: "https://www.nortic.se/ticket/event/90088",
+  },
 ].map((e) => ({
   img: FALLBACK_IMG,
   ...e,
 }));
 
 export const EVENT_CONTENT = {
+  "barnKUL Julgransplundring": {
+    body: `<p>Lördag 9 januari kl. 11–11:45 dansar vi ut julen i Vallentuna Kulturhus. Vallentuna Folkdansförening leder sång och dans runt granen för hela familjen.</p>
+      <p>Gratis, ingen föranmälan. Arrangör: Kultur Vallentuna. <a href="https://www.vallentuna.se/uppleva-och-gora/evenemang-och-motesplatser/evenemang/evenemang/2026-12-18-barnkul-julgransplundring" target="_blank" rel="noopener">Kommunens sida</a>. Bild: Vallentuna kommun.</p>`,
+  },
+  "barnKUL Knattebio: Jumpers Operation Bäver": {
+    body: `<p>Lördag 16 januari kl. 11–12:45 visar Kultur Vallentuna den animerade sci-fi-komedin <em>Jumpers Operation Bäver</em> på knattebion i Vallentuna Kulturhus. 19-åriga djurvännen och aktivisten Mabel Tanaka använder ny teknik för att föra över sitt medvetande till en naturtrogen robotbäver.</p>
+      <p>Gratis, ingen förbokning. <a href="https://www.vallentuna.se/uppleva-och-gora/evenemang-och-motesplatser/evenemang/evenemang/2026-12-18-barnkul-jumpers-operation-baver" target="_blank" rel="noopener">Kommunens sida</a>. Bild: Vallentuna kommun.</p>`,
+  },
+  "barnKUL Sagoyoga": {
+    body: `<p>Lördag 30 januari kl. 11–11:40 i Vallentuna Kulturhus. Med fantasin, roliga positioner och övningar tar Julia Fredäng med barn 3–7 år och deras vuxna ut på en yogaresa med sagan som utgångspunkt.</p>
+      <p>Gratis, ingen föranmälan. Arrangör: Kultur Vallentuna. <a href="https://www.vallentuna.se/uppleva-och-gora/evenemang-och-motesplatser/evenemang/evenemang/2026-12-15-barnkul-sagoyoga" target="_blank" rel="noopener">Kommunens sida</a>. Bild: Vallentuna kommun.</p>`,
+  },
+  "Hembygdstorsdag — Hemberga, brunnen som försvann": {
+    body: `<p>Torsdag 4 februari kl. 19–20 i Kulturrummet, Vallentuna Kulturhus. Kring sekelskiftet 1900 hade brunnshotellen sin glansperiod, och i Täby kyrkby växte en verksamhet upp kring Hemberga brunn med ”Sveriges mest radioaktiva vatten”. Kvällen handlar om brunnslivet ur en musikers synvinkel, och om hur brunnen försvann. Jan Thor framför musiken.</p>
+      <p>Fri entré, ingen anmälan. Arrangörer: Vallentuna Hembygdsförening och Kultur Vallentuna. <a href="https://www.vallentuna.se/uppleva-och-gora/evenemang-och-motesplatser/evenemang/evenemang/2026-12-16-hembygdstorsdag---hemberga---brunnen-som-forsvann" target="_blank" rel="noopener">Kommunens sida</a>. Bild: Vallentuna kommun.</p>`,
+  },
+  "Jano — Mats och Morgan feat. Henrik Linder": {
+    body: `<p>Söndag 7 februari kl. 18:30 på Vallentuna Teater. Mats Öberg på klaviatur och Morgan Ågren på trummor har i över fyra decennier gjort musik i gränslandet mellan jazz, fusion, rock och progg. Den här kvällen spelar de med basisten Henrik Linder, känd från Dirty Loops.</p>
+      <p>Biljetter: <a href="https://www.nortic.se/ticket/event/90085" target="_blank" rel="noopener">Nortic</a> · <a href="https://jano.nu/mats-morgan" target="_blank" rel="noopener">jano.nu</a>.</p>`,
+  },
+  "Jano — James & Karin Experience": {
+    body: `<p>Söndag 21 februari kl. 18:30 på Vallentuna Teater. En kväll tillbaka till 70-talets barnsånger, som ”Älgarna demonstrerar” och ”Hur ska jag göra för att komma över vägen?”. James Hollingworth gjorde dem tillsammans med Karin Ljungman, och kvällen är en hyllning till Karin.</p>
+      <p>Med James Hollingworth, Ida Lindberg (sång, slagverk), Anton Toorell (gitarr, sång), Vilhelm Bromander (kontrabas), Alex Zethson (piano, gitarr, sång) och Cornelia Nilsson (trummor, sång).</p>
+      <p>Biljetter: <a href="https://www.nortic.se/ticket/event/90088" target="_blank" rel="noopener">Nortic</a> · <a href="https://jano.nu/hollingworth" target="_blank" rel="noopener">jano.nu</a>.</p>`,
+  },
+  "Fredens tid – samtal med Stig Fredrikson": {
+    body: `<p>Onsdag 17 februari kl. 19–20 i <strong>Kulturrummet, Vallentuna Kulturhus</strong>. Årets första Samtal i Samtiden med Stig Fredrikson, journalist, författare och tidigare redaktionschef för SVT:s Aktuellt, som under många år var korrespondent i USA och Sovjetunionen. Utgångspunkten är hans bok <em>Fredens tid: det som formade mig</em>, om ett liv i det fria ordets tjänst och om varför yttrandefriheten måste försvaras.</p>
+      <p>Arrangörer: Åbybergskyrkans församling, Kultur Vallentuna, Bilda och Bibliotek Vallentuna. Källa och bild: <a href="https://www.vallentuna.se/uppleva-och-gora/evenemang-och-motesplatser/evenemang/evenemang/2026-12-03-fredens-tid" target="_blank" rel="noopener">Vallentuna kommuns evenemangskalender</a>.</p>`,
+  },
   "Saga Bio: Arne goes to space": {
     body: `<p>Torsdag 3 december kl. 18–20 i <strong>Kårsta-Ekskogens bygdegård</strong>. Bröderna Arne och Stefan fyller dagarna i norrländska Brobyn med vedhuggning och jaktlagsgnabb, tills en utomjording kraschlandar bakom vedboden. Arne döper honom till Roland, Stefan vill inte ha någon snyltande rymdgubbe under sitt tak.</p>
       <p>Biljett 120 kr. Boka plats via Saga Bio och betala på plats med Swish eller kontant; platsen hålls till 15 minuter före start. Källa och bild: <a href="https://bygdegarden.nu/evenemang/arne-goes-to-space-kopia" target="_blank" rel="noopener">bygdegarden.nu</a>.</p>`,

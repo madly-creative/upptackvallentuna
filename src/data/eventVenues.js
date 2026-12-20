@@ -25,10 +25,11 @@ export const EVENT_VENUES = {
   "ekskogens-bygdegard": { name: "Kårsta-Ekskogens bygdegård", addressLocality: "Ekskogen" },
   "frosunda-station": { name: "Frösunda station", addressLocality: "Frösunda" },
   "karsta-bibliotek": { name: "Kårsta bibliotek", addressLocality: "Kårsta" },
-  "karby-bibliotek": { name: "Karby bibliotek", addressLocality: "Brottby" },
+  "karby-bibliotek": { name: "Karby bibliotek, KUBen", streetAddress: "Vadavägen 1 C", addressLocality: "Brottby" },
   svista: { name: "Svista", addressLocality: "Brottby" },
   angarn: { name: "Angarns Bio", addressLocality: "Angarn" },
   konstrundan: { name: "Öppna ateljéer i Täby och Vallentuna", addressLocality: "Vallentuna" },
   "fritidsgarden-mega": { name: "Fritidsgården Mega", streetAddress: "Gymnasievägen 5", addressLocality: "Vallentuna" },
+  "abybergskyrkan": { name: "Åbybergskyrkan", streetAddress: "Bergvägen 2", addressLocality: "Vallentuna" },
   "vallentuna-kommun": { name: "Flera platser i Vallentuna", addressLocality: "Vallentuna" },
 };
