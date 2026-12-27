@@ -1309,6 +1309,21 @@ export const events = [
     source: "https://www.vallentuna.se/uppleva-och-gora/evenemang-och-motesplatser/evenemang/evenemang/2026-12-15-barnkul-sagoyoga",
   },
   {
+    host: "Kultur- och fritidsförvaltningen, Vallentuna kommun",
+    venue: "navet-ballstaberg",
+    title: "Invigning av NAVet i Bällstaberg",
+    date: "2027-02-02",
+    addedDate: "2026-12-27",
+    when: "Tis 2 feb · 17–19",
+    time: "17:00 – 19:00",
+    cat: "KULTUR",
+    kids: true,
+    note: "Invigningsfest för nya mötesplatsen NAVet på Bällstabergs torg, med bandklippning, uppträdanden av kulturskolans elever, musik och prova-på-aktiviteter. Biblioteket och Ung & Aktiv fritid är på plats.",
+    img: "/assets/evenemang/invigning-navet/cover.webp",
+    imgFit: "native",
+    source: "https://www.vallentuna.se/uppleva-och-gora/evenemang-och-motesplatser/evenemang/evenemang/2026-12-22-invigning-navet-i-ballstaberg",
+  },
+  {
     host: "Vallentuna Hembygdsförening / Kultur Vallentuna",
     venue: "vallentuna-kulturhus",
     title: "Hembygdstorsdag — Hemberga, brunnen som försvann",
@@ -1366,6 +1381,10 @@ export const events = [
 }));
 
 export const EVENT_CONTENT = {
+  "Invigning av NAVet i Bällstaberg": {
+    body: `<p>Tisdag 2 februari kl. 17–19 inviger Vallentuna kommun den nya mötesplatsen NAVet på Bällstabergs torg 10. Det blir bandklippning, uppträdanden, musik och prova-på-aktiviteter. Kulturskolans elever är kvällens stjärnor och visar bredden i det kulturskolan erbjuder på NAVet. Biblioteket och Ung &amp; Aktiv fritid är också där, och kommunstyrelsens ordförande Johan Skog håller tal.</p>
+      <p>Resten av vecka 5 fortsätter invigningen med sagostund för förskolor och aktiviteter för ungdomar och seniorer. Kommunen lägger ut hela programmet i slutet av januari. Arrangör: Kultur- och fritidsförvaltningen. Källa: <a href="https://www.vallentuna.se/uppleva-och-gora/evenemang-och-motesplatser/evenemang/evenemang/2026-12-22-invigning-navet-i-ballstaberg" target="_blank" rel="noopener">Vallentuna kommuns evenemangskalender</a>. Bild: Vallentuna kommun, med väggmålningen ”Vi stannar kvar här” av Rana Kadry.</p>`,
+  },
   "barnKUL Julgransplundring": {
     body: `<p>Lördag 9 januari kl. 11–11:45 dansar vi ut julen i Vallentuna Kulturhus. Vallentuna Folkdansförening leder sång och dans runt granen för hela familjen.</p>
       <p>Gratis, ingen föranmälan. Arrangör: Kultur Vallentuna. <a href="https://www.vallentuna.se/uppleva-och-gora/evenemang-och-motesplatser/evenemang/evenemang/2026-12-18-barnkul-julgransplundring" target="_blank" rel="noopener">Kommunens sida</a>. Bild: Vallentuna kommun.</p>`,

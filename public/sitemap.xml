@@ -291,21 +291,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://upptackvallentuna.se/evenemang/julklappsinslagning-med-julmys-2026-12-21.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://upptackvallentuna.se/evenemang/juldagsbio-jonssonligan-och-wall-enberg-2026-12-25.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://upptackvallentuna.se/evenemang/bio-halvatta-farskt-vatten-till-blommorna-2026-12-25.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://upptackvallentuna.se/evenemang/mellandagsblues-2026-2026-12-27.html</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
@@ -347,6 +332,11 @@
   </url>
   <url>
     <loc>https://upptackvallentuna.se/evenemang/barnkul-sagoyoga-2027-01-30.html</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://upptackvallentuna.se/evenemang/invigning-av-navet-i-ballstaberg-2027-02-02.html</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
