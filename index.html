@@ -260,7 +260,7 @@
     </div>
   </div>
 
-  <!-- Jul i Vallentuna: säsongssektion 25 nov–6 jan (samma fönster som julfilmen), fylls av renderJul() -->
+  <!-- Jul i Vallentuna: säsongssektion 25 nov–6 jan (samma fönster som julfilmen), fylls av renderSeason() -->
   <div class="band band--jul" id="julBand" data-sec="jul" hidden>
   <section class="jul-sec" aria-labelledby="julTitle">
     <header class="jul-head">
@@ -273,6 +273,22 @@
       <button type="button" class="jul-tile" data-track="jul-julbord" onclick="heroGoSearch('julbord')"><b>Julbord</b><span>Boka bord i bygden</span></button>
       <button type="button" class="jul-tile" data-track="jul-julklappar" onclick="openCategory('gard')"><b>Julklappar från gårdarna</b><span>Gårdsbutiker och hantverk</span></button>
       <button type="button" class="jul-tile" data-track="jul-alla" onclick="showView('hander')"><b>Hela julkalendern</b><span>Alla evenemang till trettonhelgen</span></button>
+    </nav>
+  </section>
+  </div>
+
+  <!-- Januari i Vallentuna: tar över efter julen, fylls av renderSeason() och försvinner av sig själv 1 februari -->
+  <div class="band band--januari" id="januariBand" data-sec="januari" hidden>
+  <section class="jul-sec" aria-labelledby="januariTitle">
+    <header class="jul-head">
+      <h2 id="januariTitle">Januari i Vallentuna</h2>
+      <p class="jul-lede">Det som händer i bygden den här månaden.</p>
+    </header>
+    <div class="jul-events" id="januariEvents"></div>
+    <nav class="jul-tiles" aria-label="Mer i januari">
+      <button type="button" class="jul-tile" data-track="januari-fika" onclick="openCategory('fika')"><b>Fika i värmen</b><span>Kaféer och bagerier</span></button>
+      <button type="button" class="jul-tile" data-track="januari-natur" onclick="openCategory('natur')"><b>Ut i vinterluften</b><span>Leder, sjöar och naturreservat</span></button>
+      <button type="button" class="jul-tile" data-track="januari-alla" onclick="showView('hander')"><b>Hela kalendern</b><span>Alla kommande evenemang</span></button>
     </nav>
   </section>
   </div>
@@ -313,7 +329,7 @@
 
   </div>
 
-  <div class="band band--events" data-sec="helgen">
+  <div class="band band--events" id="helgenBand" data-sec="helgen">
   <!-- 2. Helgen / Just nu (evenemang + öppet + väder i ett) -->
   <section class="today-brief" id="todayBrief" aria-label="Helgen i Vallentuna">
     <div class="inner">
@@ -360,7 +376,8 @@
   </section>
   </div>
 
-  <div class="band band--guides" data-sec="rutt">
+  <!-- Dold sedan jan 2027: 0 klick på fem veckor. Ta bort hidden för att visa igen. -->
+  <div class="band band--guides" data-sec="rutt" hidden>
   <!-- 6. Gör en eftermiddag -->
   <div class="sec route-sec">
     <div class="sec-head">
@@ -410,7 +427,8 @@
   <article class="weekly-fact-card" id="weeklyFactCard" aria-label="Veckans Visste du att"></article>
   </div>
 
-  <div class="band band--tip" data-sec="tipsa">
+  <!-- Dold sedan jan 2027: 0 klick på fem veckor. "Tipsa oss" finns kvar i menyn och sidfoten. -->
+  <div class="band band--tip" data-sec="tipsa" hidden>
   <aside class="smultron-banner" id="smultronBanner" hidden aria-labelledby="smultronBannerTitle">
     <div class="inner">
       <img class="smultron-banner-sprig" src="/assets/shared/smultron-sprig.webp" alt="" width="310" height="369" decoding="async" aria-hidden="true">

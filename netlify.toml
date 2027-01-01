@@ -3,6 +3,11 @@
   publish = "dist"
   functions = "netlify/functions"
 
+# Länkar ska peka på .html, som canonical och sitemap. Evenemangens adresser utan .html
+# 301:as i public/_redirects, som scripts/generate-seo.mjs skapar vid varje bygge.
+[build.processing.html]
+  pretty_urls = false
+
 [build.environment]
   NODE_VERSION = "22"
 

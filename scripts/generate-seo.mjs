@@ -592,6 +592,17 @@ for (const e of events) {
   if (!past) eventUrls.push({ loc: canonical, priority: "0.7" });
 }
 
+/**
+ * En adress per evenemang: Netlify svarar 200 på både /evenemang/x och /evenemang/x.html, så
+ * besök och Google-signaler delas. Canonical och sitemap säger .html → tvinga dit (301!).
+ * Kräver pretty_urls = false i netlify.toml, annars skrivs länkarna om till adressen utan .html.
+ */
+writeFileSync(
+  join(root, "public/_redirects"),
+  ["/evenemang", ...events.map((e) => `/evenemang/${eventSlug(e)}`)].map((p) => `${p} ${p}.html 301!\n`).join(""),
+  "utf8"
+);
+
 const guideDir = join(root, "public/guide");
 if (existsSync(guideDir)) rmSync(guideDir, { recursive: true });
 mkdirSync(guideDir, { recursive: true });

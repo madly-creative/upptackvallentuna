@@ -2379,8 +2379,8 @@ import {
     const step=()=>Math.max(220, Math.round(scroller.clientWidth*0.72));
     let startLeft=null;
     const sync=()=>{
-      // ≤4 kort: fyll raden. Fler → horisontell scroll + pilar/fade.
-      const wantFill=cardCount>0 && cardCount<=4;
+      // ≤4 kort som får plats (minst 220 px var): fyll raden. Annars horisontell scroll + pilar.
+      const wantFill=cardCount>0 && cardCount<=4 && scroller.clientWidth/cardCount>=220;
       wrap.classList.toggle("is-fill", wantFill);
       const max=scroller.scrollWidth-scroller.clientWidth;
       const overflow=max>8;
@@ -2559,22 +2559,41 @@ import {
     startHomeHeroCarousel();
   }
 
-  /* ---------- Jul i Vallentuna (säsong 25 nov–6 jan) ---------- */
+  /* ---------- Säsongsband efter heron: jul (25 nov–6 jan), sedan januari ---------- */
   const JUL_RE=/(^|[^a-zåäö])(jul|lucia|advent|glögg|tomte|pepparkak|trettond)/i;
-  function isJulSeason(d=new Date()){
-    const m=d.getMonth()+1, t=d.getDate();
-    return (m===11&&t>=25)||m===12||(m===1&&t<=6);
+  /** Sista juldagen (trettondagen) om det är julsäsong i dag, annars null. */
+  function julSeasonEnd(iso=todayISO){
+    const y=Number(iso.slice(0,4)), md=iso.slice(5);
+    if(md>="11-25") return `${y+1}-01-06`;
+    return md<="01-06" ? `${y}-01-06` : null;
   }
-  function renderJul(){
-    const band=document.getElementById('julBand');
-    const host=document.getElementById('julEvents');
-    if(!band||!host) return;
-    const list=isJulSeason()?liveEvents.filter(e=>JUL_RE.test(`${e.title} ${e.cat||""}`)).slice(0,12):[];
-    if(!list.length){ band.hidden=true; host.innerHTML=""; return; }
-    host.innerHTML=happenScrollHTML(list.map(e=>eventCard(e,true)).join(""),"Julevenemang");
-    band.hidden=false;
+  function renderSeasonBand(bandId,hostId,list,label){
+    const band=document.getElementById(bandId);
+    const host=document.getElementById(hostId);
+    if(!band||!host) return false;
+    band.hidden=!list.length;
+    if(!list.length){ host.innerHTML=""; return false; }
+    host.innerHTML=happenScrollHTML(list.map(e=>eventCard(e,true)).join(""),label);
     wireHappenScroll(host);
     fitNativeImages(host);
+    return true;
+  }
+  /** Jul i Vallentuna; när julens evenemang är slut tar Januari i Vallentuna över till månadens slut. */
+  function renderSeason(){
+    const julEnd=julSeasonEnd();
+    const jul=julEnd?liveEvents.filter(e=>e.date<=julEnd && JUL_RE.test(`${e.title} ${e.cat||""}`)).slice(0,12):[];
+    const julOn=renderSeasonBand('julBand','julEvents',jul,"Julevenemang");
+    const month=todayISO.slice(0,7);
+    const januari=!julOn && month.endsWith("-01") ? liveEvents.filter(e=>e.date.startsWith(month)).slice(0,12) : [];
+    const januariOn=renderSeasonBand('januariBand','januariEvents',januari,"Evenemang i januari");
+    // Samma kort två gånger i rad är brus: visa Helgen först när något händer inom en vecka.
+    const helgen=document.getElementById('helgenBand');
+    if(helgen){
+      const soon=new Date(todayISO+"T12:00:00Z");
+      soon.setUTCDate(soon.getUTCDate()+7);
+      const soonISO=soon.toISOString().slice(0,10);
+      helgen.hidden=januariOn && !liveEvents.some(e=>e.date<=soonISO);
+    }
   }
   function renderTodayBrief(){
     const grid=document.getElementById('todayBriefGrid');
@@ -2744,7 +2763,7 @@ import {
       grid.innerHTML="";
       refreshPulse();
       try{ renderTodayBrief(); }catch(e){}
-  try{ renderJul(); }catch(e){}
+  try{ renderSeason(); }catch(e){}
       return;
     }
     homeShownNames=new Set(pool.map(x=>x.p.name));
@@ -3749,7 +3768,7 @@ import {
       renderVoicesHome();
       renderLevererarHome();
       renderHappenHome();
-      try{ renderJul(); }catch(e){}
+      try{ renderSeason(); }catch(e){}
       renderLists();
       renderFavorites();
       renderPendingAdmin();
@@ -4833,7 +4852,7 @@ import {
       try{ renderVoicesHome(); }catch(e){}
       try{ renderLevererarHome(); }catch(e){}
       try{ renderHappenHome(); }catch(e){}
-      try{ renderJul(); }catch(e){}
+      try{ renderSeason(); }catch(e){}
       try{ renderRoute(); }catch(e){}
     }
     // Keep scroll position when deep-linking into a moment; otherwise go to top

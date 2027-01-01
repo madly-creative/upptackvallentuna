@@ -36,7 +36,7 @@ Principer: få eventnamn, egenskaper i stället för nya namn, automatik före h
 ## Sektioner
 
 Märk ett block med `data-sec="namn"` så räknas det automatiskt (synlighet + klick). Startsidan har:
-`hero`, `hero-evenemang`, `vart-vill-du`, `helgen`, `handplockat`, `nara-dig`, `veckans-guide`, `rutt`, `berattelser`, `visste-du`, `tipsa`, `nyhetsbrev`, samt `nav`, `nav-mobil`, `footer`, `evenemang-modal` (klick, inte synlighet).
+`hero`, `hero-evenemang`, `jul` (25 nov–6 jan), `januari` (efter julen, till 31 jan), `vart-vill-du`, `helgen`, `nara-dig`, `handplockat`, `veckans-guide`, `berattelser`, `visste-du`, `nyhetsbrev` (`rutt` och `tipsa` är dolda sedan januari 2027), samt `nav`, `nav-mobil`, `footer`, `evenemang-modal` (klick, inte synlighet).
 Omärkta block får vyns id (`hander`, `plats` …) eller närmaste sektions-id.
 
 ## Implementation

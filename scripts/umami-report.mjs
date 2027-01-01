@@ -97,7 +97,7 @@ if (!now) {
   process.exit(2);
 }
 const prev = await quiet(stats(prevStart, prevEnd), null);
-const [pages, entries, exits, refs, devices, events] = await Promise.all([
+const [pagesRaw, entriesRaw, exitsRaw, refs, devices, events] = await Promise.all([
   quiet(metric("path"), []),
   quiet(metric("entry"), []),
   quiet(metric("exit"), []),
@@ -105,6 +105,16 @@ const [pages, entries, exits, refs, devices, events] = await Promise.all([
   quiet(metric("device"), []),
   quiet(metric("event"), []),
 ]);
+// /evenemang/x och /evenemang/x.html är samma sida → slå ihop (även historik från före omdirigeringen)
+const mergePaths = (list) => {
+  const sum = new Map();
+  for (const r of list) {
+    const key = String(r.key).replace(/(.)\.html$/, "$1");
+    sum.set(key, (sum.get(key) || 0) + r.n);
+  }
+  return [...sum].map(([key, n]) => ({ key, n })).sort((a, b) => b.n - a.n);
+};
+const [pages, entries, exits] = [pagesRaw, entriesRaw, exitsRaw].map(mergePaths);
 const ev = Object.fromEntries(events.map((r) => [r.key, r.n]));
 const [clickSec, clickEl, seenRaw, depthHome, outKind, outDest, outName, searches, filters, actions, actionItems] = await Promise.all([
   quiet(values("click", "sec"), []),
