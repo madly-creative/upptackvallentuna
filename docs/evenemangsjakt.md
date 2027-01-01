@@ -1,6 +1,6 @@
 # Veckans evenemangsjakt
 
-En schemalagd körning varje söndag morgon letar upp nya evenemang i Vallentuna, korrläser dem mot källorna och öppnar en PR. Inget går live förrän Juha har granskat och mergat.
+En schemalagd körning varje söndag morgon letar upp nya evenemang i Vallentuna och korrläser dem mot källorna. Bekräftade evenemang publiceras direkt (Juhas beslut 1 januari 2027). Osäkra evenemang läggs i en separat PR som väntar på Juha.
 
 ## Grundregler
 
@@ -9,7 +9,10 @@ En schemalagd körning varje söndag morgon letar upp nya evenemang i Vallentuna
 3. **Bilder** bara från arrangören eller kommunens evenemangssida (det bilden publicerats för), eller fritt licensierade (Wikimedia Commons, ange fotograf och licens). Hellre ingen bild än en felaktig eller osäker. Bilder med igenkännbara personer i utsatta grupper (barn i närbild, LSS-verksamhet) läggs inte in utan att Juha säger ja.
 4. **Horisont:** de närmaste ca 10 veckorna. Längre fram bara stora evenemang (festivaler, marknader, kända artister).
 5. **Urval:** det som är värt en utflykt eller ett besök: konserter, teater, bio, föredrag med namngiven gäst, marknader, festivaler, barnaktiviteter av engångstyp, utställningsinvigningar. Hoppa över veckovisa programpunkter (sagostund, bokfika, läxhjälp, språkcafé, öppen verksamhet) och gudstjänster.
-6. **Skicka aldrig något live.** Rutinen öppnar en PR och postar en notis, inget mer.
+6. **Två spår.**
+   - **Bekräftat, publiceras direkt:** datum, veckodag, klockslag och plats står likadant i arrangörens egen sida, eller i två oberoende källor som stämmer överens (t.ex. kommunen och Nortic). Platsen är ett befintligt venue-id eller har en gatuadress som står i källan. Inga osäkerhetsord och inga motstridiga uppgifter. Bilden följer regel 3 och visar inga igenkännbara personer ur utsatta grupper. `event-check` har 0 FEL och ingen dubblettvarning, och `npm test`, `generate:seo` och `build` går igenom. Då öppnas en PR som mergas direkt när CI är grön.
+   - **Osäkert, väntar på Juha:** allt annat, t.ex. en enda källa som inte är arrangörens, olika tider i olika källor, möjlig dubblett, ny plats utan belagd adress eller en bild som behöver Juhas ja. Det läggs i en separat PR som inte mergas förrän Juha säger till. Ett osäkert evenemang får aldrig stoppa de bekräftade.
+   - Ändringar i skript, tester eller annat än evenemangsdata går alltid via Juha.
 
 ## Steg för steg
 
@@ -27,7 +30,7 @@ node scripts/event-check.mjs --known    # allt som redan finns (för dubblettkol
 5. **Skriv in.** Lägg evenemangen i en JSON-fil (samma fält som i events.js plus `body` med HTML för EVENT_CONTENT, där källa och bildkredit står) och kör `node scripts/event-add.mjs nya.json`. `addedDate` sätts till idag.
 6. **Kontrollera.** `node scripts/event-check.mjs` stoppar fel veckodag, passerade datum, okända platser, saknade bilder och källor, och varnar för möjliga dubbletter. Rätta alla FEL, bedöm varje OBS.
 7. **Bygg.** `npm test && npm run generate:seo && npm run build`. Genererade sidor och sitemap ska med i commiten.
-8. **PR.** Öppna en PR mot main med tabellen nedan och posta en kort notis till Juha.
+8. **PR.** Bekräftade: en PR mot main med tabellen nedan, som mergas när CI är grön. Osäkra: en egen PR från en egen gren, som väntar på Juha. Posta sedan en kort notis till Juha om vad som publicerades och vad som väntar.
 
 ## Källor
 
