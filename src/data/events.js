@@ -1223,6 +1223,19 @@ export const events = [
     source: "https://www.vallentuna.se/uppleva-och-gora/evenemang-och-motesplatser/evenemang/evenemang/2026-09-23-lovfilm-zootropolis-2",
   },
   {
+    host: "Saga Bio / Kårsta-Ekskogens bygdegård",
+    venue: "ekskogens-bygdegard",
+    title: "Saga Bio: Hösten med Göran",
+    date: "2027-01-03",
+    addedDate: "2027-01-01",
+    when: "Sön 3 jan · 18–20",
+    time: "18:00 – 20:00",
+    cat: "KULTUR",
+    note: "Bio i bygdegården i Ekskogen: nybakade naprapaten Göran får USA:s president på behandlingsbänken. Med Peter Magnusson och David Hellenius. 120 kr, boka plats och betala på plats med Swish eller kontant.",
+    img: "/assets/evenemang/saga-bio-hosten-med-goran/cover.webp",
+    source: "https://bygdegarden.nu/evenemang/hosten-med-goran-kopia",
+  },
+  {
     host: "Vallentuna Folkdansförening / Kultur Vallentuna",
     venue: "vallentuna-kulturhus",
     title: "barnKUL Julgransplundring",
@@ -1251,6 +1264,32 @@ export const events = [
     img: "/assets/evenemang/barnkul-jumpers-operation-baver/cover.webp",
     imgFit: "native",
     source: "https://www.vallentuna.se/uppleva-och-gora/evenemang-och-motesplatser/evenemang/evenemang/2026-12-18-barnkul-jumpers-operation-baver",
+  },
+  {
+    host: "Saga Bio / Kårsta-Ekskogens bygdegård",
+    venue: "ekskogens-bygdegard",
+    title: "Saga Bio: Färskt vatten åt blommorna",
+    date: "2027-01-17",
+    addedDate: "2027-01-01",
+    when: "Sön 17 jan · 18–21",
+    time: "18:00 – 21:00",
+    cat: "KULTUR",
+    note: "Bio i bygdegården i Ekskogen: kyrkogårdsvaktmästaren Violette i Bourgogne tvingas möta sitt förflutna. Efter den bästsäljande romanen. 120 kr, boka plats och betala på plats med Swish eller kontant.",
+    img: "/assets/evenemang/saga-bio-farskt-vatten-at-blommorna/cover.webp",
+    source: "https://bygdegarden.nu/evenemang/farskt-vatten-at-blommorna",
+  },
+  {
+    host: "Orkesta Bygdegård Lindholmen",
+    venue: "orkesta-bygdegard",
+    title: "Brädspelskväll i Orkesta",
+    date: "2027-01-20",
+    addedDate: "2027-01-01",
+    when: "Ons 20 jan · 18–21",
+    time: "18:00 – 21:00",
+    cat: "KULTUR",
+    note: "Gratis brädspelskväll i Orkesta Bygdegård (Lindholmsvägen 245). Brett urval av spel för alla åldrar, för nybörjare och inbitna spelare.",
+    img: "/assets/evenemang/bradspelskvall/cover.webp",
+    source: "https://www.orkestahembygd.se/event/brdspelskvll-2-lyk84",
   },
   {
     host: "Aktiv Fritid / Vallentuna Kulturskola",
@@ -1338,6 +1377,18 @@ export const events = [
     source: "https://www.vallentuna.se/uppleva-och-gora/evenemang-och-motesplatser/evenemang/evenemang/2026-12-16-hembygdstorsdag---hemberga---brunnen-som-forsvann",
   },
   {
+    host: "Orkesta hembygdsförening",
+    venue: "orkesta-bygdegard",
+    title: "Murder mystery-kväll i Orkesta",
+    date: "2027-02-05",
+    addedDate: "2027-01-01",
+    when: "Fre 5 feb · 19–22",
+    time: "19:00 – 22:00",
+    cat: "KULTUR",
+    note: "Spelkväll med mordgåtor från Hidden Reality i Orkesta Bygdegård: granska vittnesförhör, obduktionsrapporter och ledtrådar och lös fallet tillsammans. Från 15 år. 150 kr (medlemmar 100 kr), anmälan senast 22 januari.",
+    source: "https://www.orkestahembygd.se/event/murdermystery",
+  },
+  {
     host: "Jano / Vallentuna Teater",
     venue: "vallentuna-teater",
     title: "Jano — Mats och Morgan feat. Henrik Linder",
@@ -1348,6 +1399,19 @@ export const events = [
     cat: "KULTUR",
     note: "Mats Öberg och Morgan Ågren, med basisten Henrik Linder från Dirty Loops, hos jazzklubben Jano på Vallentuna Teater. Jazz, fusion och progg. Biljetter via Nortic.",
     source: "https://www.nortic.se/ticket/event/90085",
+  },
+  {
+    host: "Orkesta hembygdsförening",
+    venue: "orkesta-bygdegard",
+    title: "Orkestaloppet",
+    date: "2027-02-14",
+    addedDate: "2027-01-01",
+    when: "Sön 14 feb · 11–13",
+    time: "11:00 – 13:00",
+    cat: "SPORT",
+    kids: true,
+    note: "Familjelopp i Orkesta: spring, jogga eller promenera en slinga på 2,2 km så många varv du vill. Medalj, dryck och tilltugg ingår. Vuxen 100 kr, barn 50 kr, familj 250 kr (medlemmar 200 kr).",
+    source: "https://www.orkestahembygd.se/event/orkestaloppet",
   },
   {
     host: "Åbybergskyrkan / Kultur Vallentuna / Bilda / Bibliotek Vallentuna",
@@ -1381,6 +1445,27 @@ export const events = [
 }));
 
 export const EVENT_CONTENT = {
+  "Saga Bio: Hösten med Göran": {
+    body: `<p>Söndag 3 januari kl. 18–20 i <strong>Kårsta-Ekskogens bygdegård</strong>. Göran är singel igen och nybakad naprapat. När USA:s president får nackspärr under ett Nato-möte i stan hamnar hon plötsligt på hans behandlingsbänk, och både världspolitiken och Görans kärleksliv står på spel. Med Peter Magnusson, David Hellenius, Mirja Turestedt med flera. Barntillåten.</p>
+      <p>Biljett 120 kr. Boka plats via Saga Bio och betala på plats med Swish eller kontant; platsen hålls till 15 minuter före start. Källa och bild: <a href="https://bygdegarden.nu/evenemang/hosten-med-goran-kopia" target="_blank" rel="noopener">bygdegarden.nu</a>.</p>`,
+  },
+  "Saga Bio: Färskt vatten åt blommorna": {
+    body: `<p>Söndag 17 januari kl. 18–21 i <strong>Kårsta-Ekskogens bygdegård</strong>. Violette är kyrkogårdsvaktmästare i en liten stad i Bourgogne. När en poliskommissarie kommer till stan avslöjas länge begravda hemligheter, och Violette tvingas konfrontera sitt förflutna, samtidigt som hon kanske får en nytändning för livet och kärleken. Baserad på den bästsäljande boken med samma namn. Från 11 år.</p>
+      <p>Biljett 120 kr. Boka plats via Saga Bio och betala på plats med Swish eller kontant; platsen hålls till 15 minuter före start. Källa och bild: <a href="https://bygdegarden.nu/evenemang/farskt-vatten-at-blommorna" target="_blank" rel="noopener">bygdegarden.nu</a>.</p>`,
+  },
+  "Brädspelskväll i Orkesta": {
+    body: `<p>Onsdag 20 januari kl. 18–21 i Orkesta Bygdegård, Lindholmen. Här finns ett brett urval av spel för alla åldrar, oavsett om du är nybörjare eller inbiten brädspelare. Gratis.</p>
+      <p>Arrangör: Orkesta hembygdsförening. Källa och bild: <a href="https://www.orkestahembygd.se/event/brdspelskvll-2-lyk84" target="_blank" rel="noopener">orkestahembygd.se</a>.</p>`,
+  },
+  "Murder mystery-kväll i Orkesta": {
+    body: `<p>Fredag 5 februari kl. 19–22 i Orkesta Bygdegård, Lindholmen. Under kvällen blir deltagarna mordutredare och försöker tillsammans lösa ett olöst fall från Hidden Reality: vittnesförhör, polisutredningar, obduktionsrapporter, bilder från mordplatsen och nyhetsartiklar ska granskas och teorierna diskuteras.</p>
+      <p>Åldersgräns 15 år. Anmälningsavgift 150 kr, 100 kr för medlemmar. Sista anmälningsdag 22 januari. Arrangör och källa: <a href="https://www.orkestahembygd.se/event/murdermystery" target="_blank" rel="noopener">Orkesta hembygdsförening</a>.</p>`,
+  },
+  "Orkestaloppet": {
+    body: `<p>Söndag 14 februari kl. 11–13 i Orkesta. Ett lopp för hela familjen där alla tar sig runt i sin egen takt: slingan är 2,2 km och du väljer själv hur många varv du springer, joggar eller promenerar. Nummerlapp, medalj, dryck och något energirikt efter loppet ingår.</p>
+      <p>Hämta nummerlappen på bygdegården gärna 30 minuter före start; gemensam uppvärmning kl. 10.45. Efteråt finns korv, kaffe och fika att köpa i Orkesta bygdegård.</p>
+      <p>Startavgift: vuxen 100 kr, barn 50 kr, familj (2 vuxna och upp till 4 barn) 250 kr, 200 kr för medlemmar. Arrangör och källa: <a href="https://www.orkestahembygd.se/event/orkestaloppet" target="_blank" rel="noopener">Orkesta hembygdsförening</a>.</p>`,
+  },
   "Invigning av NAVet i Bällstaberg": {
     body: `<p>Tisdag 2 februari kl. 17–19 inviger Vallentuna kommun den nya mötesplatsen NAVet på Bällstabergs torg 10. Det blir bandklippning, uppträdanden, musik och prova-på-aktiviteter. Kulturskolans elever är kvällens stjärnor och visar bredden i det kulturskolan erbjuder på NAVet. Biblioteket och Ung &amp; Aktiv fritid är också där, och kommunstyrelsens ordförande Johan Skog håller tal.</p>
       <p>Resten av vecka 5 fortsätter invigningen med sagostund för förskolor och aktiviteter för ungdomar och seniorer. Kommunen lägger ut hela programmet i slutet av januari. Arrangör: Kultur- och fritidsförvaltningen. Källa: <a href="https://www.vallentuna.se/uppleva-och-gora/evenemang-och-motesplatser/evenemang/evenemang/2026-12-22-invigning-navet-i-ballstaberg" target="_blank" rel="noopener">Vallentuna kommuns evenemangskalender</a>. Bild: Vallentuna kommun, med väggmålningen ”Vi stannar kvar här” av Rana Kadry.</p>`,
